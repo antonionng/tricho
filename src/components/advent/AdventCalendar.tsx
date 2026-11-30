@@ -199,7 +199,7 @@ export function AdventCalendar({
                   <span className="advent-door-face advent-door-front flex flex-col justify-between p-5 sm:p-6">
                     <span className="relative flex items-start justify-between">
                       <span className="mag-caps text-[9px] opacity-70">{d.dateLabel}</span>
-                      {!d.open ? <Lock className="h-4 w-4 stroke-[1.4]" /> : <Wreath className="-mr-1 -mt-1 h-11 w-10" />}
+                      {!d.open ? <Lock className="h-4 w-4 stroke-[1.4]" /> : <Wreath className="-mr-1 -mt-1 h-12 w-11" />}
                     </span>
                     <span className="mag-didone relative text-[92px] italic leading-none sm:text-[118px]">{d.day}</span>
                     <span className="mag-caps relative text-[9px] opacity-70">

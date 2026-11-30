@@ -739,3 +739,14 @@
 @media (prefers-reduced-motion: reduce) {
   .laser-led-beam, .laser-led-pulse, .laser-led-dot { animation: none !important; }
 }
+
+/* Splashes of Christmas red and pine green in the Christmas edition. */
+.advent-bulb-red { background: #ff5a6e; box-shadow: 0 0 10px 3px rgba(214, 31, 60, 0.8), 0 0 2px 1px #ffc2ca; }
+.advent-bulb-green { background: #5fe0a0; box-shadow: 0 0 10px 3px rgba(22, 150, 90, 0.8), 0 0 2px 1px #c6f5dd; }
+.festive-page { position: relative; }
+.festive-page .mag-body .mag-drop::first-letter { color: #b3122b; }
+.festive-page blockquote > span:first-child { color: #0f5132; }
+.festive-page blockquote > span:last-child { background: #b3122b; }
+.festive-sway { animation: festive-sway 4.5s ease-in-out infinite; }
+@keyframes festive-sway { 0%, 100% { transform: rotate(-2.2deg); } 50% { transform: rotate(2.2deg); } }
+@media (prefers-reduced-motion: reduce) { .festive-sway { animation: none !important; } }

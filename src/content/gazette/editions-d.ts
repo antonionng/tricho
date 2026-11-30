@@ -323,6 +323,22 @@ export const editionsD: Edition[] = [
         ],
       },
       {
+        // Proposed programme: topics and guest presenters to be confirmed by Karley before the events are created.
+        kind: "glance",
+        kicker: "Masterclass programme",
+        title: "A live masterclass every month takes you from January to June 2027.",
+        rows: [
+          { label: "Wednesday 20 January, 7pm", value: "Hair loss after cancer treatment: the first appointment and the choices in hair replacement." },
+          { label: "Wednesday 17 February, 7pm", value: "Clarifying and chelating: explaining mineral build-up to a client in words they can follow." },
+          { label: "Wednesday 17 March, 7pm", value: "When to refer: recognising the scalp concerns that need a medical opinion." },
+          { label: "Wednesday 21 April, 7pm", value: "Introducing a Head Spa service: consultation, pricing and aftercare." },
+          { label: "Monday 26 April", value: "Trichollective UK 2027 at Whittlebury Hall, a full day in person." },
+          { label: "Wednesday 19 May, 7pm", value: "Supporting children and young people who are experiencing hair loss." },
+          { label: "Wednesday 17 June, 7pm", value: "Reading the evidence: how to assess a claim about a device or an ingredient." },
+          { label: "How to join", value: "Masterclasses are live online and free for members, with every recording kept on Trichollective TV. Reserve your place at trichollective.net/events." },
+        ],
+      },
+      {
         kind: "interactive",
         kicker: "Before 2027",
         title: "Three things are worth getting in place before the new year.",
@@ -368,7 +384,7 @@ export const editionsD: Edition[] = [
       {
         kind: "cta",
         kicker: "Thank you",
-        title: "Thank you for reading Trichozette and being part of Trichollective.",
+        title: "Thank you for reading Trichozette this year.",
         intro: "If you have something to share, there is space here for it.",
         blocks: [
           {
