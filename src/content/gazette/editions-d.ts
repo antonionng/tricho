@@ -5,6 +5,7 @@ const KARLEY = "Karley Weir, Founder of Trichollective";
 export const editionsD: Edition[] = [
   /* ------------------------------------------------------------------ */
   /* 10. The Christmas edition                                           */
+  /* Brought to you by LIVDOR, with their monthly partner feature.       */
   /* Karley's column "Out and about with Trichollective", and the        */
   /* 12 Days of Christmas calendar (src/content/advent.ts).              */
   /* ------------------------------------------------------------------ */
@@ -17,6 +18,7 @@ export const editionsD: Edition[] = [
     standfirst:
       "Karley takes you out and about with Trichollective this season, from Little Lady Locks in Manchester to ART in London, with honest conversations from the clinic room, three things to get in place before 2027 and a gift a day from 12 to 23 December.",
     coverImageKey: "headSpa",
+    supportedBy: { name: "LIVDOR", slug: "livdor", url: "https://www.livdor.com" },
     coverTone: "dark",
     festive: "christmas",
     audience: ["cosmetic", "clinical", "medical"],
@@ -80,6 +82,36 @@ export const editionsD: Edition[] = [
             blocks: [{ type: "p", text: "A dermatologist or another medical professional can investigate where that's needed." }],
           },
         ],
+      },
+      {
+        kind: "partner",
+        kicker: "Our Christmas partner",
+        label: "Partner feature",
+        title: "This Christmas edition is brought to you by LIVDOR.",
+        standfirst:
+          "LIVDOR is a British haircare brand founded by Adam Bond in early 2025, after his own experience of hair loss. As a Founding Premium Partner of Trichollective, LIVDOR supports this Christmas edition of Trichozette.",
+        partner: { name: "LIVDOR", slug: "livdor", url: "https://www.livdor.com", ctaLabel: "Visit livdor.com" },
+        theme: { paper: "#f4f3f0", ink: "#0f1e35", accent: "#e0463e", onAccent: "#ffffff" },
+        imageKey: "livdorLifestyleReading",
+        blocks: [
+          {
+            type: "p",
+            text: "Having explored clinic treatments himself, Adam wanted to make laser hair growth technology more accessible for people to use at home. Today he focuses on developing LIVDOR and building relationships with hair and scalp professionals across the UK and Ireland.",
+          },
+          {
+            type: "p",
+            text: "Inside this edition, Adam explains the difference between laser and LED devices in plain language, so practitioners have a clear way to talk clients through the technology and set honest expectations.",
+          },
+          { type: "pull", text: "Adam wanted to make laser hair growth technology more accessible for people to use at home." },
+        ],
+        facts: [
+          { label: "Founder", value: "Adam Bond" },
+          { label: "What it is", value: "A laser cap for use at home" },
+          { label: "Inside this edition", value: "Laser and LED, explained" },
+          { label: "Partner page", value: "trichollective.net/partners/livdor" },
+        ],
+        disclosure:
+          "LIVDOR is a Founding Premium Partner of Trichollective and supports this edition. Trichollective wrote and edited this page and kept editorial control.",
       },
       {
         kind: "article",
@@ -191,6 +223,74 @@ export const editionsD: Edition[] = [
         ],
       },
       {
+        kind: "partner",
+        kicker: "LIVDOR",
+        label: "Sponsored partner feature",
+        // Every quotation is from Adam Bond's written answers of 12 November 2026, trimmed to whole sentences.
+        // Awaiting: Karley's check of the clinical wording, then Adam's approval.
+        title: "Laser and LED, explained.",
+        standfirst:
+          "Clients often ask what the difference is between a laser cap and an LED device. Adam Bond, founder of LIVDOR, answers in plain language, so practitioners have a clear way to explain the technology and set honest expectations.",
+        partner: { name: "LIVDOR", slug: "livdor", url: "https://www.livdor.com", ctaLabel: "Visit livdor.com" },
+        theme: { paper: "#f4f3f0", ink: "#0f1e35", accent: "#e0463e", onAccent: "#ffffff" },
+        imageKey: "livdorCap",
+        blocks: [
+          { type: "h", text: "The difference, in plain terms" },
+          {
+            type: "p",
+            text: "“The main difference is how the light is delivered,” Adam says. “Lasers produce a more focused, directional beam of light, whereas LEDs produce light that spreads out more widely. Think of it a bit like the difference between a focused beam and a normal torch.”",
+          },
+          {
+            type: "p",
+            text: "“Both can be used in hair growth treatments, but they aren't quite the same technology. There has been some encouraging research into both, although laser therapy has been studied extensively for pattern hair loss. At LIVDOR, we've chosen to use 272 laser diodes rather than LEDs, delivering focused red light across the scalp.”",
+          },
+          { type: "pull", text: "It's not simply a case of more power being better." },
+          { type: "h", text: "Three specifications to compare" },
+          {
+            type: "list",
+            items: [
+              "Wavelength: “essentially the colour of the light. Red light between 630 and 660nm has been widely studied for hair growth, and LIVDOR uses 650nm.”",
+              "Power: “how much light each laser produces. LIVDOR uses 5mW per laser. It's not simply a case of more power being better, though. What matters is delivering the right amount of light over a treatment session.”",
+              "Number of lasers: “important for coverage. However, it's not just about having the highest number. How those lasers are positioned and how the light is delivered are equally important.”",
+            ],
+          },
+          { type: "h", text: "What a home routine looks like" },
+          {
+            type: "p",
+            text: "“With LIVDOR, it's really straightforward. You wear the cap for 30 minutes, three times a week,” Adam says. “The biggest thing I always emphasise is consistency. It's a bit like going to the gym. You wouldn't expect to see a difference after one session. It's about building it into your routine and sticking with it over several months.”",
+          },
+          { type: "h", text: "The most common misunderstanding" },
+          {
+            type: "p",
+            text: "“One of the biggest misunderstandings is that all red light caps are basically the same. They can look very similar from the outside, but the technology inside can be quite different. Some use lasers, some use LEDs and others use a combination. People sometimes assume that more lights or more power automatically means better results, which isn't necessarily true.”",
+          },
+          {
+            type: "callout",
+            title: "Before suggesting a home-use device",
+            text: "“The first thing is understanding what's causing the hair loss and how advanced it is,” Adam says. “Low-level laser therapy is generally best suited to people with pattern hair thinning where the hair follicles are still active. It isn't creating brand new follicles where they've been permanently lost. Practitioners should also check for any relevant scalp conditions, medications that increase sensitivity to light or other reasons the treatment might not be suitable.”",
+          },
+          {
+            type: "quiz",
+            question: "A client says a cap with more lights must work better. What is the most accurate reply?",
+            options: [
+              "Yes, more diodes always means a better result.",
+              "Not necessarily: wavelength, power per diode, placement and consistent use all matter.",
+              "Only LED caps are worth considering.",
+            ],
+            answer: 1,
+            explain: "Adam's point is that no single number tells the whole story. Compare wavelength, power and coverage, look at the published research, and make sure the client can keep to the routine.",
+          },
+        ],
+        facts: [
+          { label: "Founder", value: "Adam Bond" },
+          { label: "Technology", value: "Low-level laser, 272 diodes at 650nm, 5mW per diode" },
+          { label: "Routine", value: "30 minutes, three times a week (per LIVDOR's instructions)" },
+          { label: "Partner page", value: "trichollective.net/partners/livdor" },
+        ],
+        disclosure:
+          "LIVDOR is a Founding Premium Partner of Trichollective and sponsors this feature. Trichollective wrote and edited it from Adam Bond's written answers and kept editorial control. It describes a product and is not medical advice.",
+      },
+      {
         kind: "article",
         kicker: "From the clinic room",
         title: "Clients want to understand what they are paying for before they commit.",
@@ -281,6 +381,11 @@ export const editionsD: Edition[] = [
         ],
         offers: ["account", "member", "business"],
       },
+    ],
+    sources: [
+      { label: "LIVDOR", url: "https://www.livdor.com" },
+      { label: "Passion4hair", url: "https://www.passion4hair.com" },
+      { label: "Little Lady Locks", url: "https://www.littleladylocks.com" },
     ],
   },
 ];

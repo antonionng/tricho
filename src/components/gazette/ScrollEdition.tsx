@@ -340,7 +340,13 @@ export function ScrollEdition({
             {/* Fairy lights along the top of the cover, behind the bar. */}
             <LightString swags={2} depth={26} className="absolute inset-x-0 top-0 flex sm:hidden" />
             <LightString swags={4} depth={30} className="absolute inset-x-0 top-0 hidden sm:flex" />
-            <TreeCluster className="pointer-events-none absolute bottom-24 right-8 hidden h-[190px] w-[200px] opacity-95 md:block lg:right-14 [@media(max-height:720px)]:hidden" />
+            {/* Kept clear of the sponsor's mark, which sits in the bottom-right corner. */}
+            <TreeCluster
+              className={cn(
+                "pointer-events-none absolute right-8 hidden opacity-95 md:block lg:right-14 [@media(max-height:720px)]:hidden",
+                edition.supportedBy ? "bottom-52 h-[150px] w-[160px] [@media(max-height:860px)]:hidden" : "bottom-24 h-[190px] w-[200px]"
+              )}
+            />
           </>
         )}
         <div className="absolute inset-x-0 top-16 flex justify-between px-5 mag-caps text-[9px] text-white/80 sm:px-10 sm:text-[10px]">
