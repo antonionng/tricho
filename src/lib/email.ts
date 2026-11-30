@@ -16,6 +16,8 @@ export type SendEmailInput = {
   tag?: string;
   /** Files sent with the email. One with a contentId is shown inline where the HTML says src="cid:{contentId}". */
   attachments?: EmailAttachment[];
+  /** Hold the email at Resend and send it at this moment (ISO 8601 with an offset). */
+  scheduledAt?: string;
 };
 
 export type EmailAttachment = {
@@ -61,7 +63,7 @@ export function textToHtml(text: string) {
   return `<div style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.6;color:#3a3a3a;max-width:600px">${html}</div>`;
 }
 
-export async function sendEmail({ to, subject, text, html, replyTo, unsubscribeUrl, tag, attachments }: SendEmailInput): Promise<SendEmailResult> {
+export async function sendEmail({ to, subject, text, html, replyTo, unsubscribeUrl, tag, attachments, scheduledAt }: SendEmailInput): Promise<SendEmailResult> {
   const key = process.env.AUTH_RESEND_KEY;
   const from = process.env.AUTH_EMAIL_FROM || "Trichollective <onboarding@resend.dev>";
   const recipients = (Array.isArray(to) ? to : [to]).filter((r) => r && !r.endsWith(".local"));
@@ -91,6 +93,8 @@ export async function sendEmail({ to, subject, text, html, replyTo, unsubscribeU
       text,
       html: html ?? textToHtml(text),
       ...(reply ? { reply_to: reply } : {}),
+      // Resend holds the email and sends it at this moment (ISO 8601), so a send can be queued ahead of time.
+      ...(scheduledAt ? { scheduled_at: scheduledAt } : {}),
       ...(unsubscribeUrl
         ? { headers: { "List-Unsubscribe": `<${unsubscribeUrl}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" } }
         : {}),

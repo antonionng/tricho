@@ -412,7 +412,7 @@ export const editionsC: Edition[] = [
           {
             type: "callout",
             title: "Masterclass: Laser, LED and dose: understanding the specifications",
-            text: "Adam Bond (LIVDOR) and Karley Weir co-present LIVDOR's first sponsored masterclass. The date will be announced to every Trichollective account. It is open to every member, and non-members can buy a guest ticket at trichollective.net/events.",
+            text: "Adam Bond (LIVDOR) and Karley Weir co-present LIVDOR's first sponsored masterclass. It takes place online on Wednesday 16 December 2026 at 7pm. It is free for every member, and non-members can buy a guest ticket at trichollective.net/events/laser-led-and-dose.",
           },
           {
             type: "checklist",

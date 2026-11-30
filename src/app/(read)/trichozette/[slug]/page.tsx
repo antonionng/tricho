@@ -56,8 +56,10 @@ export default async function EditionPage({
 
   // Gated pages never leave the server for readers without access: only their titles do.
   // The gate carries the ways to join, so the edition's own join page isn't listed among them.
-  const rest = edition.pages.slice(PUBLIC_PREVIEW_PAGES);
-  const shown = full ? edition.pages : edition.pages.slice(0, PUBLIC_PREVIEW_PAGES);
+  // A partner's pages are always open, signed in or not: their sponsorship and feature are meant to be seen by everyone.
+  const open = (p: (typeof edition.pages)[number], i: number) => i < PUBLIC_PREVIEW_PAGES || p.kind === "partner";
+  const rest = edition.pages.filter((p, i) => !open(p, i));
+  const shown = full ? edition.pages : edition.pages.filter(open);
   // The 12 Days of Christmas page is worked out for each reader: which doors are open and which they have claimed.
   const live = shown.some((p) => p.kind === "advent")
     ? // A private review link can look ahead too, so a brand can see its door before it opens.

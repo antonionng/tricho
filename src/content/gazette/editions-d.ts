@@ -108,6 +108,7 @@ export const editionsD: Edition[] = [
           { label: "Founder", value: "Adam Bond" },
           { label: "What it is", value: "A laser cap for use at home" },
           { label: "Inside this edition", value: "Laser and LED, explained" },
+          { label: "Live masterclass", value: "Wednesday 16 December, 7pm" },
           { label: "Partner page", value: "trichollective.net/partners/livdor" },
         ],
         disclosure:
@@ -272,6 +273,11 @@ export const editionsD: Edition[] = [
             text: "“The first thing is understanding what's causing the hair loss and how advanced it is,” Adam says. “Low-level laser therapy is generally best suited to people with pattern hair thinning where the hair follicles are still active. It isn't creating brand new follicles where they've been permanently lost. Practitioners should also check for any relevant scalp conditions, medications that increase sensitivity to light or other reasons the treatment might not be suitable.”",
           },
           {
+            type: "callout",
+            title: "Join the masterclass on Wednesday 16 December at 7pm",
+            text: "Adam Bond and Karley Weir co-present “Laser, LED and dose: understanding the specifications”, live online and sponsored by LIVDOR. It is free for every member, and non-members can buy a guest ticket. Reserve your place at trichollective.net/events/laser-led-and-dose.",
+          },
+          {
             type: "quiz",
             question: "A client says a cap with more lights must work better. What is the most accurate reply?",
             options: [
@@ -326,8 +332,9 @@ export const editionsD: Edition[] = [
         // Proposed programme: topics and guest presenters to be confirmed by Karley before the events are created.
         kind: "glance",
         kicker: "Masterclass programme",
-        title: "A live masterclass every month takes you from January to June 2027.",
+        title: "A live masterclass every month takes you from December to June.",
         rows: [
+          { label: "Wednesday 16 December, 7pm", value: "Laser, LED and dose: understanding the specifications, with Adam Bond and Karley Weir. Sponsored by LIVDOR." },
           { label: "Wednesday 20 January, 7pm", value: "Hair loss after cancer treatment: the first appointment and the choices in hair replacement." },
           { label: "Wednesday 17 February, 7pm", value: "Clarifying and chelating: explaining mineral build-up to a client in words they can follow." },
           { label: "Wednesday 17 March, 7pm", value: "When to refer: recognising the scalp concerns that need a medical opinion." },
