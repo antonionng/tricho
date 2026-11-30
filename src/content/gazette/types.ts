@@ -80,6 +80,10 @@ export type Page =
       theme?: { paper: string; ink: string; accent: string; /** Text on the accent, when ink is too dark against it. */ onAccent?: string; sans?: boolean };
       imageKey?: ImageKey;
       blocks: Block[];
+      /** An interactive explainer shown before the story. Screen only; print keeps the words. */
+      explainer?: "laser-led";
+      /** More of the partner's own photographs, shown as a strip after the story. */
+      gallery?: ImageKey[];
       /** Short facts shown beside the story. */
       facts?: { label: string; value: string }[];
       /** A plain statement of any connection between the partner and Trichollective. */

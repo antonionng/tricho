@@ -8,6 +8,7 @@ import type { Page } from "@/content/gazette";
 import { Body } from "./Prose";
 import { Rise } from "./Parallax";
 import { Mark } from "./Partners";
+import { LaserLedExplainer } from "./LaserLedExplainer";
 import { cn } from "@/lib/utils";
 
 /** A sans brand face (e.g. Kiera's Inter) for the body, pull quotes and callouts. */
@@ -67,6 +68,8 @@ export function PartnerFeature({ page, index }: { page: Extract<Page, { kind: "p
         </div>
       </div>
 
+      {page.explainer === "laser-led" && <LaserLedExplainer />}
+
       {/* The story, on the partner's paper. */}
       <div className="bg-[var(--pf-paper)] px-5 py-20 text-[var(--pf-ink)] sm:px-10 md:py-28">
         <div className="mx-auto grid max-w-7xl gap-14 lg:grid-cols-12">
@@ -105,6 +108,26 @@ export function PartnerFeature({ page, index }: { page: Extract<Page, { kind: "p
           </aside>
         </div>
       </div>
+      {/* More of the partner's own photographs. */}
+      {page.gallery && page.gallery.length > 0 && (
+        <div className="bg-[var(--pf-ink)] px-5 py-14 text-[var(--pf-paper)] sm:px-10 md:py-20">
+          <div className={cn("mx-auto grid max-w-7xl gap-4", page.gallery.length > 1 && "md:grid-cols-2")}>
+            {page.gallery.map((key) => {
+              const g = images[key];
+              return (
+                <Rise key={key}>
+                  <figure>
+                    <div className="relative aspect-[4/3] overflow-hidden">
+                      <Image src={img(g, 1400)} alt={g.alt} fill sizes="(min-width:768px) 50vw, 100vw" className="object-cover transition-transform duration-700 hover:scale-[1.03]" />
+                    </div>
+                    <figcaption className="mag-caps mt-3 text-[8.5px] opacity-60">{creditLine(g)}</figcaption>
+                  </figure>
+                </Rise>
+              );
+            })}
+          </div>
+        </div>
+      )}
     </section>
   );
 }

@@ -92,7 +92,7 @@ export const editionsD: Edition[] = [
           "LIVDOR is a British haircare brand founded by Adam Bond in early 2025, after his own experience of hair loss. As a Founding Premium Partner of Trichollective, LIVDOR supports this Christmas edition of Trichozette.",
         partner: { name: "LIVDOR", slug: "livdor", url: "https://www.livdor.com", ctaLabel: "Visit livdor.com" },
         theme: { paper: "#f4f3f0", ink: "#0f1e35", accent: "#e0463e", onAccent: "#ffffff" },
-        imageKey: "livdorLifestyleReading",
+        imageKey: "ire13",
         blocks: [
           {
             type: "p",
@@ -234,6 +234,8 @@ export const editionsD: Edition[] = [
         partner: { name: "LIVDOR", slug: "livdor", url: "https://www.livdor.com", ctaLabel: "Visit livdor.com" },
         theme: { paper: "#f4f3f0", ink: "#0f1e35", accent: "#e0463e", onAccent: "#ffffff" },
         imageKey: "livdorCap",
+        explainer: "laser-led",
+        gallery: ["livdorLifestyleReading", "livdorLifestyleLaptop"],
         blocks: [
           { type: "h", text: "The difference, in plain terms" },
           {
