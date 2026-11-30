@@ -28,6 +28,7 @@ export function adventClaimEmail(p: { name: string | null; door: AdventDoor }): 
       body: [`Hello ${firstNameOf(p.name)},`, `You claimed today's gift from ${brand}, so here it is to keep.`, d.body].join("\n\n"),
       code: d.code,
       facts: [
+        ...(d.offers ?? []).map((o): [string, string] => [o.code ? `Code ${o.code}` : "Offer", o.detail]),
         ...(d.redeem ? ([["How to use it", d.redeem]] as [string, string][]) : []),
         ...(d.terms ? ([["Terms", d.terms]] as [string, string][]) : []),
       ],

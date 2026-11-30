@@ -1,4 +1,4 @@
-import { ADVENT_DAYS, ADVENT_DOORS, ADVENT_START, type AdventDoor } from "@/content/advent";
+import { ADVENT_DAYS, ADVENT_DOORS, ADVENT_START, type AdventDoor, type AdventOffer } from "@/content/advent";
 
 /** Today's date in the UK, as "YYYY-MM-DD". */
 export function ukToday(now = new Date()) {
@@ -45,14 +45,15 @@ export function todaysDoor(today = ukToday()): AdventDoor | null {
 
 /** Whether a door has something to claim: a brand offer with a code or a way to redeem it. */
 export function isClaimable(d: AdventDoor) {
-  return d.kind === "brand" && !!(d.code || d.redeem);
+  return d.kind === "brand" && !!(d.code || d.redeem || d.offers?.some((o) => o.code));
 }
 
 /** What a claim reveals. Never sent to the browser before the person has claimed. */
-export type ClaimReveal = { code?: string; redeem?: string };
+export type ClaimReveal = { code?: string; redeem?: string; codes?: { label: string; code: string }[] };
 
 export function claimReveal(d: AdventDoor): ClaimReveal {
-  return { code: d.code, redeem: d.redeem };
+  const codes = (d.offers ?? []).flatMap((o) => (o.code ? [{ label: o.title, code: o.code }] : []));
+  return { code: d.code, redeem: d.redeem, ...(codes.length ? { codes } : {}) };
 }
 
 /**
@@ -65,7 +66,9 @@ export type PublicDoor = {
   dateLabel: string;
   open: boolean;
   door:
-    | (Omit<AdventDoor, "code" | "redeem" | "reserved" | "cta"> & {
+    | (Omit<AdventDoor, "code" | "redeem" | "reserved" | "cta" | "offers"> & {
+        /** The offers without their codes. */
+        offers?: Omit<AdventOffer, "code">[];
         cta: { label: string; href: string; external: boolean };
         claimable: boolean;
         claimed: ClaimReveal | null;
@@ -77,7 +80,7 @@ export function publicDoors(openCount: number, claimedDoors: number[] = []): Pub
   return ADVENT_DOORS.map((d) => {
     const open = d.day <= openCount;
     // eslint-disable-next-line @typescript-eslint/no-unused-vars
-    const { code, redeem, reserved, cta, ...rest } = d;
+    const { code, redeem, reserved, cta, offers, ...rest } = d;
     const claimable = isClaimable(d);
     return {
       day: d.day,
@@ -87,6 +90,8 @@ export function publicDoors(openCount: number, claimedDoors: number[] = []): Pub
       door: open
         ? {
             ...rest,
+            // eslint-disable-next-line @typescript-eslint/no-unused-vars
+            ...(offers ? { offers: offers.map(({ code: _code, ...o }) => o) } : {}),
             // Every button goes through the tracked link, so clicks are counted per door.
             cta: { label: cta.label, href: `/christmas/go/${d.day}`, external: /^https?:/.test(cta.href) },
             claimable,

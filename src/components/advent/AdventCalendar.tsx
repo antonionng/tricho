@@ -277,7 +277,7 @@ function GiftDialog({
   const stagger = (i: number): CSSProperties => ({ animationDelay: `${0.12 + i * 0.09}s` });
 
   return (
-    <DialogContent className={cn(gazetteFonts, "max-h-[92dvh] gap-0 overflow-y-auto rounded-none border border-black bg-[#fbfaf7] p-0 sm:max-w-lg")}>
+    <DialogContent className={cn(gazetteFonts, "max-h-[92dvh] gap-0 overflow-y-auto rounded-none border border-black bg-[#fbfaf7] p-0", door.offers && door.offers.length > 1 ? "sm:max-w-2xl" : "sm:max-w-lg")}>
       <div className="advent-scene relative flex flex-col gap-5 overflow-hidden p-6 sm:p-8" style={{ background: `radial-gradient(90% 90% at 50% 0%, rgba(255,255,255,0.2), transparent 70%), ${accent}` }}>
         <Sparks count={22} spread={230} />
         <div className="advent-rise relative flex items-center justify-between gap-3 pr-8" style={stagger(0)}>
@@ -309,13 +309,37 @@ function GiftDialog({
           </div>
         </DialogDescription>
 
+        {door.offers && door.offers.length > 0 && (
+          <ul className={cn("advent-rise grid gap-4", door.offers.length > 1 && "sm:grid-cols-2")} style={stagger(4)}>
+            {door.offers.map((o) => (
+              <li key={o.title} className="flex flex-col border border-black/15 bg-white">
+                {o.image && (
+                  // Product photographs come from the brand, so a plain img rather than next/image.
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={o.image.src} alt={o.image.alt} className="aspect-square w-full object-contain p-3" loading="lazy" />
+                )}
+                <div className="flex flex-col gap-1.5 border-t border-black/10 p-4">
+                  <p className="mag-didone text-[19px] leading-[1.15]">{o.title}</p>
+                  <p className="mag-serif text-[14px] leading-[1.5] text-black/75">{o.detail}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        )}
+
         {door.claimable && (
           <div className="advent-rise relative border border-black bg-white p-4 sm:p-5" style={stagger(5)}>
             {reveal ? (
               <div className="relative flex flex-col gap-3">
                 {justClaimed && <Sparks count={16} spread={170} />}
-                <p className="mag-caps text-[9px] text-black/60">{reveal.code ? "Your code" : "Your gift is claimed"}</p>
+                <p className="mag-caps text-[9px] text-black/60">{reveal.codes?.length ? "Your codes" : reveal.code ? "Your code" : "Your gift is claimed"}</p>
                 {reveal.code && <CodeChip code={reveal.code} />}
+                {reveal.codes?.map((c) => (
+                  <div key={c.code} className="flex flex-col gap-1.5">
+                    <p className="mag-serif text-[14px] text-black/75">{c.label}</p>
+                    <CodeChip code={c.code} />
+                  </div>
+                ))}
                 {reveal.redeem && <p className="text-[14px] leading-relaxed text-ink-2">{reveal.redeem}</p>}
                 <p className="inline-flex items-center gap-1.5 text-[13px] text-muted-foreground">
                   <Mail className="h-3.5 w-3.5" aria-hidden /> We have emailed you a copy to keep.

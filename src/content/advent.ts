@@ -23,6 +23,15 @@ export type AdventBrand = {
   partnerSlug?: string;
 };
 
+/** One offer behind a door. The code is only ever shown after a claim. */
+export type AdventOffer = {
+  title: string;
+  detail: string;
+  /** A product photograph, as a path under /public or an https link. */
+  image?: { src: string; alt: string };
+  code?: string;
+};
+
 export type AdventDoor = {
   /** The door number, 1 to 12. */
   day: number;
@@ -35,6 +44,8 @@ export type AdventDoor = {
   title: string;
   body: string;
   brand?: AdventBrand;
+  /** The offers behind the door when there is more than one, each with its own picture and code. */
+  offers?: AdventOffer[];
   /** The code to quote. Only shown to people who are signed in. */
   code?: string;
   /** How to use the code. */
@@ -70,6 +81,13 @@ const KIERA: AdventBrand = {
   logoUrl: "/partners/kiera/logo.png",
   accent: "#1A1A1A",
   website: "https://kierasi.com",
+};
+
+const PASSION4HAIR: AdventBrand = {
+  name: "Passion4hair",
+  logoUrl: "/partners/passion4hair/logo.png",
+  accent: "#3B2A63",
+  website: "https://www.passion4hair.com",
 };
 
 const LITTLE_LADY_LOCKS: AdventBrand = {
@@ -124,12 +142,29 @@ export const ADVENT_DOORS: AdventDoor[] = [
   },
   {
     day: 5,
-    kind: "trichollective",
-    reserved: true,
-    headline: "Watch",
-    title: "Catch up on a masterclass you missed, with a cup of tea.",
-    body: "Every live masterclass and case round is recorded for members on Trichollective TV, including December's session on pricing and presenting scalp services. Pick the one you have been meaning to get to.",
-    cta: { label: "Open Trichollective TV", href: "/tv" },
+    kind: "brand",
+    headline: "Free gifts with Malibu C",
+    title: "Buy a Malibu C scalp favourite from Passion4hair and receive a free gift with it.",
+    body: "Passion4hair, the UK home of Malibu C and EMME brushes, has two gifts for our community. Choose the Scalp Scrub or the Head Lab Intro Kit, or claim both.",
+    brand: PASSION4HAIR,
+    offers: [
+      {
+        title: "A free 6 oz Scalp Scrub with the 16 oz",
+        detail: "Buy a 16 oz Malibu C Scalp Scrub for £26 + VAT and receive a free 6 oz Malibu C Scalp Scrub.",
+        image: { src: "/partners/passion4hair/scalp-scrub-16oz.jpg", alt: "Malibu C Head Lab Scalp Scrub, 16 oz" },
+        // code: to come from Passion4hair
+      },
+      {
+        title: "Two free EMME brushes with the Head Lab Intro Kit",
+        detail: "Buy a Malibu C Head Lab Intro Kit for £99 + VAT and receive two free EMME Nordic Blue brushes: one Oval and one Blue Styler.",
+        image: { src: "/partners/passion4hair/head-lab-kit.jpg", alt: "Malibu C Head Lab Kit with scope, shampoo, reconstructor and Crystal Gel" },
+        // code: to come from Passion4hair
+      },
+    ],
+    // Passion4hair are setting up a code for each offer; add them above and replace this line with their instructions.
+    redeem: "Order from Passion4hair and say you are claiming the Trichollective 12 Days of Christmas offer.",
+    terms: "Prices exclude VAT. Offers run from 16 December 2026 to 20 January 2027.",
+    cta: { label: "Shop Passion4hair", href: "https://www.passion4hair.com" },
   },
   {
     day: 6,
