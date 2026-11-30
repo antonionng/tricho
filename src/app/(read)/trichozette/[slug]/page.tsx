@@ -51,7 +51,8 @@ export default async function EditionPage({
 
   const [ctx, editions, archive] = await Promise.all([getMemberContext(), getEditions(), getArchive()]);
   // A private review link shows the whole edition to whoever holds it, signed in or not.
-  const full = canReadInFull(ctx) || (await isReviewLink(searchParams));
+  const review = await isReviewLink(searchParams);
+  const full = canReadInFull(ctx) || review;
 
   // Gated pages never leave the server for readers without access: only their titles do.
   // The gate carries the ways to join, so the edition's own join page isn't listed among them.
@@ -59,7 +60,8 @@ export default async function EditionPage({
   const shown = full ? edition.pages : edition.pages.slice(0, PUBLIC_PREVIEW_PAGES);
   // The 12 Days of Christmas page is worked out for each reader: which doors are open and which they have claimed.
   const live = shown.some((p) => p.kind === "advent")
-    ? await adventLive({ userId: ctx.session?.user?.id ?? null, isAdmin: ctx.isAdmin }, await searchParams)
+    ? // A private review link can look ahead too, so a brand can see its door before it opens.
+      await adventLive({ userId: ctx.session?.user?.id ?? null, isAdmin: ctx.isAdmin || review }, await searchParams)
     : null;
   const visiblePages = live ? shown.map((p) => (p.kind === "advent" ? { ...p, live } : p)) : shown;
   const lockedTitles = full
