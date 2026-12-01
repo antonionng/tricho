@@ -30,9 +30,10 @@ export function PartnerFeature({ page, index }: { page: Extract<Page, { kind: "p
   return (
     <section
       id={`feature-${index}`}
-      className="scroll-mt-14"
+      className="relative scroll-mt-14"
       style={{ "--pf-paper": t.paper, "--pf-ink": t.ink, "--pf-accent": t.accent, "--pf-on-accent": t.onAccent ?? t.ink } as React.CSSProperties}
     >
+      {page.anchor && <span id={page.anchor} className="absolute -top-14" aria-hidden />}
       {/* Opening: the partner's ink, a soft wash of their accent. */}
       <div
         className="relative overflow-hidden bg-[var(--pf-ink)] text-[var(--pf-paper)]"
@@ -83,7 +84,19 @@ export function PartnerFeature({ page, index }: { page: Extract<Page, { kind: "p
                   {page.facts.map((f) => (
                     <div key={f.label} className="border-b border-[var(--pf-ink)]/15 py-4">
                       <dt className="mag-caps text-[9px] opacity-60">{f.label}</dt>
-                      <dd className={cn("mt-1.5 text-[19px] leading-snug", t.sans ? "font-[family-name:var(--font-inter)] font-medium" : "mag-didone")}>{f.value}</dd>
+                      <dd className={cn("mt-1.5 text-[19px] leading-snug", t.sans ? "font-[family-name:var(--font-inter)] font-medium" : "mag-didone")}>
+                        {f.href ? (
+                          <a
+                            href={f.href}
+                            {...(/^https?:/.test(f.href) ? { target: "_blank", rel: "noopener" } : {})}
+                            className="inline-flex items-baseline gap-1.5 underline decoration-[var(--pf-accent)] decoration-2 underline-offset-4 hover:opacity-80"
+                          >
+                            {f.value} <ArrowRight className="h-3.5 w-3.5 shrink-0 self-center" aria-hidden />
+                          </a>
+                        ) : (
+                          f.value
+                        )}
+                      </dd>
                     </div>
                   ))}
                 </dl>

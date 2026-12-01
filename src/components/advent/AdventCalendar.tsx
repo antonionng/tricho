@@ -335,9 +335,15 @@ function GiftDialog({
                 <p className="mag-caps text-[9px] text-black/60">{reveal.codes?.length ? "Your codes" : reveal.code ? "Your code" : "Your gift is claimed"}</p>
                 {reveal.code && <CodeChip code={reveal.code} />}
                 {reveal.codes?.map((c) => (
-                  <div key={c.code} className="flex flex-col gap-1.5">
-                    <p className="mag-serif text-[14px] text-black/75">{c.label}</p>
+                  <div key={c.code} className="flex flex-col gap-1.5 border-b border-black/10 pb-4 last:border-0 last:pb-0">
+                    <p className="mag-didone text-[18px] leading-tight">{c.label}</p>
                     <CodeChip code={c.code} />
+                    {c.how && <p className="mag-serif text-[14px] leading-[1.5] text-black/75">{c.how}</p>}
+                    {c.url && (
+                      <a href={c.url} target="_blank" rel="noopener nofollow sponsored" className="inline-flex w-fit items-center gap-1.5 text-[14px] font-medium underline underline-offset-4">
+                        Open your private claim link <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
+                      </a>
+                    )}
                   </div>
                 ))}
                 {reveal.redeem && <p className="text-[14px] leading-relaxed text-ink-2">{reveal.redeem}</p>}

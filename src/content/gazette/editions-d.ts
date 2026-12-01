@@ -106,10 +106,10 @@ export const editionsD: Edition[] = [
         ],
         facts: [
           { label: "Founder", value: "Adam Bond" },
-          { label: "What it is", value: "A laser cap for use at home" },
-          { label: "Inside this edition", value: "Laser and LED, explained" },
-          { label: "Live masterclass", value: "Wednesday 16 December, 7pm" },
-          { label: "Partner page", value: "trichollective.net/partners/livdor" },
+          { label: "What it is", value: "A laser cap for use at home", href: "https://www.livdor.com" },
+          { label: "Inside this edition", value: "Laser and LED, explained", href: "#laser-and-led" },
+          { label: "Live masterclass", value: "Wednesday 16 December, 7pm", href: "/events/laser-led-and-dose" },
+          { label: "Partner page", value: "LIVDOR on Trichollective", href: "/partners/livdor" },
         ],
         disclosure:
           "LIVDOR is a Founding Premium Partner of Trichollective and supports this edition. Trichollective wrote and edited this page and kept editorial control.",
@@ -227,6 +227,7 @@ export const editionsD: Edition[] = [
         kind: "partner",
         kicker: "LIVDOR",
         label: "Sponsored partner feature",
+        anchor: "laser-and-led",
         // Every quotation is from Adam Bond's written answers of 12 November 2026, trimmed to whole sentences.
         // Awaiting: Karley's check of the clinical wording, then Adam's approval.
         title: "Laser and LED, explained.",
@@ -293,7 +294,8 @@ export const editionsD: Edition[] = [
           { label: "Founder", value: "Adam Bond" },
           { label: "Technology", value: "Low-level laser, 272 diodes at 650nm, 5mW per diode" },
           { label: "Routine", value: "30 minutes, three times a week (per LIVDOR's instructions)" },
-          { label: "Partner page", value: "trichollective.net/partners/livdor" },
+          { label: "Live masterclass", value: "Wednesday 16 December, 7pm", href: "/events/laser-led-and-dose" },
+          { label: "Partner page", value: "LIVDOR on Trichollective", href: "/partners/livdor" },
         ],
         disclosure:
           "LIVDOR is a Founding Premium Partner of Trichollective and sponsors this feature. Trichollective wrote and edited it from Adam Bond's written answers and kept editorial control. It describes a product and is not medical advice.",

@@ -30,6 +30,10 @@ export type AdventOffer = {
   /** A product photograph, as a path under /public or an https link. */
   image?: { src: string; alt: string };
   code?: string;
+  /** How to use this offer's code. Shown with the code, after a claim. */
+  how?: string;
+  /** A private link from the brand that applies the offer. Shown with the code, after a claim. */
+  claimUrl?: string;
 };
 
 export type AdventDoor = {
@@ -152,18 +156,21 @@ export const ADVENT_DOORS: AdventDoor[] = [
         title: "A free 6 oz Scalp Scrub with the 16 oz",
         detail: "Buy a 16 oz Malibu C Scalp Scrub for £26 + VAT and receive a free 6 oz Malibu C Scalp Scrub.",
         image: { src: "/partners/passion4hair/scalp-scrub-16oz.jpg", alt: "Malibu C Head Lab Scalp Scrub, 16 oz" },
-        // code: to come from Passion4hair
+        code: "TRICHO-SCRUB",
+        how: "Add one 16 oz Scalp Scrub and one 6 oz Scalp Scrub to your basket, then enter the code at checkout to make the 6 oz scrub free.",
       },
       {
         title: "Two free EMME brushes with the Head Lab Intro Kit",
         detail: "Buy a Malibu C Head Lab Intro Kit for £99 + VAT and receive two free EMME Nordic Blue brushes: one Oval and one Blue Styler.",
         image: { src: "/partners/passion4hair/head-lab-kit.jpg", alt: "Malibu C Head Lab Kit with scope, shampoo, reconstructor and Crystal Gel" },
-        // code: to come from Passion4hair
+        code: "TRICHO-HEADLAB",
+        how: "Sign in, open the private Head Lab claim link below and add one Head Lab Kit. The two brushes are added free and the code is applied for you.",
+        claimUrl: "https://passion4hair.com/products/malibu-c-head-lab-kit?freegifts_code=tricho-headlab",
       },
     ],
-    // Passion4hair are setting up a code for each offer; add them above and replace this line with their instructions.
-    redeem: "Order from Passion4hair and say you are claiming the Trichollective 12 Days of Christmas offer.",
-    terms: "Prices exclude VAT. Offers run from 16 December 2026 to 20 January 2027.",
+    // Codes, instructions and terms as sent by Declan at Passion4hair on 30 November 2026.
+    redeem: "Sign in to your Passion4hair trade account before adding items. New customers can apply for a trade account at passion4hair.com.",
+    terms: "Available to approved Passion4hair trade customers while stocks last, from 16 December 2026 to 20 January 2027 inclusive. One free scrub or one pair of brushes per qualifying order, and one offer per order. Prices exclude VAT.",
     cta: { label: "Shop Passion4hair", href: "https://www.passion4hair.com" },
   },
   {

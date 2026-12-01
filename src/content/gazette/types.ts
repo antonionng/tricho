@@ -85,7 +85,9 @@ export type Page =
       /** More of the partner's own photographs, shown as a strip after the story. */
       gallery?: ImageKey[];
       /** Short facts shown beside the story. */
-      facts?: { label: string; value: string }[];
+      facts?: { label: string; value: string; /** Where the fact leads, e.g. "/partners/livdor" or "#laser-and-led". */ href?: string }[];
+      /** A name other pages can link to, e.g. "laser-and-led" for "#laser-and-led". */
+      anchor?: string;
       /** A plain statement of any connection between the partner and Trichollective. */
       disclosure?: string;
       /** The label on the page. Defaults to "Partner feature"; charities use "Charity feature" and are never labelled sponsored. */

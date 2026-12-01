@@ -49,10 +49,10 @@ export function isClaimable(d: AdventDoor) {
 }
 
 /** What a claim reveals. Never sent to the browser before the person has claimed. */
-export type ClaimReveal = { code?: string; redeem?: string; codes?: { label: string; code: string }[] };
+export type ClaimReveal = { code?: string; redeem?: string; codes?: { label: string; code: string; how?: string; url?: string }[] };
 
 export function claimReveal(d: AdventDoor): ClaimReveal {
-  const codes = (d.offers ?? []).flatMap((o) => (o.code ? [{ label: o.title, code: o.code }] : []));
+  const codes = (d.offers ?? []).flatMap((o) => (o.code ? [{ label: o.title, code: o.code, how: o.how, url: o.claimUrl }] : []));
   return { code: d.code, redeem: d.redeem, ...(codes.length ? { codes } : {}) };
 }
 
@@ -68,7 +68,7 @@ export type PublicDoor = {
   door:
     | (Omit<AdventDoor, "code" | "redeem" | "reserved" | "cta" | "offers"> & {
         /** The offers without their codes. */
-        offers?: Omit<AdventOffer, "code">[];
+        offers?: Omit<AdventOffer, "code" | "how" | "claimUrl">[];
         cta: { label: string; href: string; external: boolean };
         claimable: boolean;
         claimed: ClaimReveal | null;
@@ -91,7 +91,7 @@ export function publicDoors(openCount: number, claimedDoors: number[] = []): Pub
         ? {
             ...rest,
             // eslint-disable-next-line @typescript-eslint/no-unused-vars
-            ...(offers ? { offers: offers.map(({ code: _code, ...o }) => o) } : {}),
+            ...(offers ? { offers: offers.map(({ code: _code, how: _how, claimUrl: _url, ...o }) => o) } : {}),
             // Every button goes through the tracked link, so clicks are counted per door.
             cta: { label: cta.label, href: `/christmas/go/${d.day}`, external: /^https?:/.test(cta.href) },
             claimable,
