@@ -115,6 +115,24 @@ export const editionsD: Edition[] = [
           "LIVDOR is a Founding Premium Partner of Trichollective and supports this edition. Trichollective wrote and edited this page and kept editorial control.",
       },
       {
+        // Karley's own photographs from her visits this season (Drive links in her email of 18 November).
+        // Captions describe the scene only: Karley to confirm who and where before any names are added.
+        kind: "gallery",
+        kicker: "This season in pictures",
+        title: "Karley spent the autumn in salons, clinics and classrooms across the country.",
+        intro: "A few of the moments from this season, before the doors of the 12 Days of Christmas open.",
+        photos: [
+          { imageKey: "xmasChristmasTeam", caption: "A salon already dressed for Christmas, with the team on the stairs." },
+          { imageKey: "xmasHeadSpa", caption: "A Head Spa gives a client time, and often the space to mention what has been worrying them." },
+          { imageKey: "xmasSalonTeam", caption: "Time with a salon team who make their clients feel welcome from the door." },
+          { imageKey: "xmasTrainingGroup", caption: "Back in the classroom, with colleagues learning alongside each other." },
+          { imageKey: "xmasGroupEvening", caption: "An evening with colleagues from across the industry." },
+          { imageKey: "xmasChristmasSalon", caption: "Garlands up and the season under way." },
+          { imageKey: "xmasClassroom", caption: "Catching up between sessions." },
+          { imageKey: "xmasArtLondon", caption: "So much of what we learn comes from colleagues who make time to talk." },
+        ],
+      },
+      {
         kind: "article",
         kicker: "Pride of the Industry",
         title: "Ashley-Marie Higgins and Little Lady Locks have been recognised for the work they do for children.",
@@ -140,6 +158,61 @@ export const editionsD: Edition[] = [
           {
             type: "p",
             text: "A huge congratulations to you, Ashley-Marie, and to the team around you. It was lovely to see your work recognised at the Pro Hair Awards, and I'd love to give you the space to share more of your story in a future edition of Trichozette, in your own words.",
+          },
+        ],
+      },
+      {
+        // Abigail Bond's written answers of 18 November 2026, forwarded by Karley. Spelling and punctuation
+        // tidied only, as Abigail asked. Karley promised Abigail sight of the finished article before publication.
+        kind: "article",
+        kicker: "The patient perspective",
+        title: "Abigail Bond wants every professional to remember that kindness matters most.",
+        standfirst:
+          "Abigail was the first patient perspective speaker at the very first Trichollective event. Six years into her own hair loss journey, she tells us what helped, what didn't, and what she wishes every hairdresser, trichologist and doctor understood.",
+        imageKey: "hairDetail",
+        blocks: [
+          {
+            type: "p",
+            text: "“My name is Abigail Bond. Around six years ago I began to lose my hair and was diagnosed with alopecia. GPs were not very interested and just wanted to prescribe me creams. Meanwhile I was losing all my hair. I spent hours researching, not giving up hope even though I felt pretty hopeless. Unfortunately, in the eyes of the UK, alopecia is seen as a cosmetic issue. I eventually started a JAK inhibitor in January 2025.”",
+          },
+          { type: "h", text: "Losing her hair, and finding her confidence again" },
+          {
+            type: "p",
+            text: "“Hair loss to begin with really affected my confidence, and I remember thinking, how will I survive? My hair was a huge part of my identity. But then I found my first wig and it changed everything. I found all my confidence again, and I wished I had done it sooner.”",
+          },
+          {
+            type: "p",
+            text: "“Wearing wigs was a game changer for me, but you have to find the right one. I tried on so many bad ones in the early days.”",
+          },
+          { type: "pull", text: "We just need kindness, emotional support and compassion." },
+          { type: "h", text: "Looking for support" },
+          {
+            type: "p",
+            text: "“I would say there is little to no support, sadly, through GPs. I was lucky enough to find Tina at Christos Hair Loss Group, who finally gave me light and hope after everything.”",
+          },
+          { type: "h", text: "What she wishes professionals understood" },
+          {
+            type: "p",
+            text: "“That we just need kindness, emotional support and compassion. People are often uncomfortable around women with no hair, and that makes us feel uncomfortable too.”",
+          },
+          {
+            type: "callout",
+            title: "Abigail's advice for your next appointment",
+            text: "“Always have a closed-off space, so people can feel confident sitting in their hair loss. Give longer appointments that don't feel rushed, and don't push products on people.”",
+          },
+          { type: "h", text: "Telling her story at the first Trichollective event" },
+          {
+            type: "p",
+            text: "“It was liberating. It gave me a huge confidence boost and really emphasised that everything happens for a reason. Sometimes we try so hard to make sense of something that has no sense, but I strongly believe that when you figure out the why, it can open up a whole new side of meaning.”",
+          },
+          { type: "h", text: "To anyone at the beginning" },
+          {
+            type: "p",
+            text: "“Give yourself patience and time. It's so scary and overwhelming, but it does get easier. There are more options now too, so never give up.”",
+          },
+          {
+            type: "p",
+            text: "“Your hair doesn't define you. You are in control, and hair loss doesn't stop you from achieving everything in life that you want unless you let it. Sit in the feelings, work through them and find your confidence. Find your community online, because it helps so much. Reach out to other people who are going through the same thing and understand what you're feeling.”",
           },
         ],
       },
