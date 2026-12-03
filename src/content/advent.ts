@@ -94,9 +94,11 @@ const PASSION4HAIR: AdventBrand = {
   website: "https://www.passion4hair.com",
 };
 
-const SCALP_SOLUTIONS: AdventBrand = {
-  name: "Scalp Solutions",
-  accent: "#1E2A38",
+// Scalp Solutions is the UK distributor; Peter Tobolski asked on 3 December 2026 for the door to be a Mediceuticals activation.
+const MEDICEUTICALS: AdventBrand = {
+  name: "Mediceuticals",
+  logoUrl: "/partners/mediceuticals/logo.png",
+  accent: "#283371",
   website: "https://scalpsolutions.uk.com",
   instagram: "mediceuticalsuk",
 };
@@ -106,6 +108,7 @@ const LITTLE_LADY_LOCKS: AdventBrand = {
   accent: "#D4007A",
   website: "https://www.littleladylocks.com",
   instagram: "littleladylocks",
+  logoUrl: "/partners/little-lady-locks/logo-roundel.jpg",
   partnerSlug: "little-lady-locks",
 };
 
@@ -135,9 +138,10 @@ export const ADVENT_DOORS: AdventDoor[] = [
     kind: "charity",
     headline: "Give",
     title: "Help Little Lady Locks give a child their hair back this Christmas.",
-    body: "Little Lady Locks provides free hair systems, wigs and confidence classes to children under 18 who have lost their hair. They receive no government funding, so every donation, ponytail and shared post goes straight into the next fitting.",
+    body: "Little Lady Locks provides free hair systems, wigs and confidence classes to children under 18 who have lost their hair. This Christmas their Dear Santa appeal aims to help 200 children, and because they receive no government funding, every donation, ponytail and shared post goes straight into the next fitting.",
     brand: LITTLE_LADY_LOCKS,
-    cta: { label: "How to support Little Lady Locks", href: "/partners/little-lady-locks" },
+    // Appeal link sent by Ashley Higgins on 3 December 2026.
+    cta: { label: "Donate to the Dear Santa appeal", href: "https://www.justgiving.com/campaign/help-little-lady-locks" },
   },
   {
     day: 4,
@@ -182,11 +186,16 @@ export const ADVENT_DOORS: AdventDoor[] = [
   },
   {
     day: 6,
-    kind: "trichollective",
-    headline: "Front desk",
-    title: "Put one gift on the front desk that the buyer can explain in a sentence.",
-    body: "A Head Spa or scalp consultation voucher works well when the length, what is included and how to book are written on it. For someone experiencing hair loss, a general voucher lets them choose what to book, in their own time.",
-    cta: { label: "Read Karley's Christmas column", href: "/trichozette" },
+    kind: "brand",
+    headline: "Extra 15% off",
+    title: "Take an extra 15% off Mediceuticals trade prices before Christmas.",
+    body: "Mediceuticals is the professional scalp and hair care range used in salons and trichology clinics, supplied in the UK by Scalp Solutions. Order through Scalp Solutions and the extra discount comes off trade prices across the whole Mediceuticals range, for new and existing clients. They close over Christmas, so order early if you want stock before the break.",
+    brand: MEDICEUTICALS,
+    code: "TrichoX2026",
+    redeem: "Call Scalp Solutions on 0161 727 7072 or email info@scalpsolutions.uk.com and quote the code when you order.",
+    // As sent by Heidi Weir at Scalp Solutions on 2 December 2026.
+    terms: "Available to new and existing clients. Orders must be paid in full on or before 31 January 2027. Cannot be used with any other offer.",
+    cta: { label: "Order Mediceuticals", href: "https://scalpsolutions.uk.com" },
   },
   {
     day: 7,
@@ -201,16 +210,11 @@ export const ADVENT_DOORS: AdventDoor[] = [
   },
   {
     day: 8,
-    kind: "brand",
-    headline: "Extra 15% off",
-    title: "Take an extra 15% off Mediceuticals trade prices with Scalp Solutions.",
-    body: "Scalp Solutions is the UK home of Mediceuticals, the professional scalp and hair care range used in salons and trichology clinics. Order before the end of January and the extra discount comes off trade prices across the whole range, for new and existing Scalp Solutions clients.",
-    brand: SCALP_SOLUTIONS,
-    code: "TrichoX2026",
-    redeem: "Call Scalp Solutions on 0161 727 7072 or email info@scalpsolutions.uk.com and quote the code when you order.",
-    // As sent by Heidi Weir at Scalp Solutions on 2 December 2026.
-    terms: "Available to new and existing clients. Orders must be paid in full on or before 31 January 2027. Cannot be used with any other offer.",
-    cta: { label: "Visit Scalp Solutions", href: "https://scalpsolutions.uk.com" },
+    kind: "trichollective",
+    headline: "Front desk",
+    title: "Put one gift on the front desk that the buyer can explain in a sentence.",
+    body: "A Head Spa or scalp consultation voucher works well when the length, what is included and how to book are written on it. For someone experiencing hair loss, a general voucher lets them choose what to book, in their own time.",
+    cta: { label: "Read Karley's Christmas column", href: "/trichozette" },
   },
   {
     day: 9,

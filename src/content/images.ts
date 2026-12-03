@@ -497,6 +497,24 @@ export const images = {
     height: 1636,
   },
   /* Supplied by partners for their features. */
+  littleLadyLocksDreams: {
+    src: "/partners/little-lady-locks/making-dreams-come-true.jpg",
+    alt: "Three women stand in front of the Making Dreams Come True wall of children's photographs at Little Lady Locks",
+    credit: "Little Lady Locks",
+    page: "https://www.littleladylocks.com",
+    local: true,
+    width: 1125,
+    height: 1415,
+  },
+  littleLadyLocksAppeal: {
+    src: "/partners/little-lady-locks/dear-santa-appeal.jpg",
+    alt: "The Little Lady Locks Dear Santa Christmas appeal, helping 200 children this Christmas",
+    credit: "Little Lady Locks",
+    page: "https://www.justgiving.com/campaign/help-little-lady-locks",
+    local: true,
+    width: 2000,
+    height: 666,
+  },
   livdorLifestyleReading: {
     src: "/partners/livdor/lifestyle-reading.jpg",
     alt: "A woman wearing a navy LIVDOR cap reads a magazine at home",

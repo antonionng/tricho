@@ -137,7 +137,7 @@ export const editionsD: Edition[] = [
         kicker: "Pride of the Industry",
         title: "Ashley-Marie Higgins and Little Lady Locks have been recognised for the work they do for children.",
         standfirst: "Karley went back to Manchester with Debbie Digby to spend time at Little Lady Locks.",
-        imageKey: "portraitA",
+        imageKey: "littleLadyLocksDreams",
         blocks: [
           {
             type: "p",

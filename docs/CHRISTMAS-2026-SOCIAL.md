@@ -55,7 +55,7 @@ Match the calendar in the Christmas edition, which is in Trichollective's own bl
 - The door swings open on its left hinge to the partner's colour and logo, with white light and sparks.
 
 - Daily door reveal: a short reel or animated post of the numbered door swinging open to the brand's colour and logo, with the offer headline. Screen-record the real door on `/christmas?day=N` (staff preview, signed in) if that is quickest.
-- Brand colours for the open door: Secret Hair Solutions deep green `#29382F` with blush `#EBCCC2`; PRP Pure dark red `#3A0D0D` with their red `#FF0000`; Passion4hair deep purple `#3B2A63` with their purple `#6B4BA1`; Kiera SI black `#0B0B0B`; Little Lady Locks pink `#D4007A`; Scalp Solutions navy `#1E2A38`.
+- Brand colours for the open door: Secret Hair Solutions deep green `#29382F` with blush `#EBCCC2`; PRP Pure dark red `#3A0D0D` with their red `#FF0000`; Passion4hair deep purple `#3B2A63` with their purple `#6B4BA1`; Kiera SI black `#0B0B0B`; Little Lady Locks pink `#D4007A`; Mediceuticals navy `#283371` (logo files in `public/partners/mediceuticals`).
 - Use each brand's own logo unaltered. Ask before using a brand's product photography.
 
 ## The doors
@@ -67,9 +67,9 @@ Match the calendar in the Christmas edition, which is in Trichollective's own bl
 | 3 | Mon 14 Dec | Little Lady Locks (charity) | Help give a child their hair back this Christmas | Confirmed (charity we support, never "sponsored") |
 | 4 | Tue 15 Dec | PRP Pure | 10% off PRP or microneedling training | Confirmed |
 | 5 | Wed 16 Dec | Passion4hair | A free 6 oz Malibu C Scalp Scrub with the 16 oz (£26 + VAT), and two free EMME Nordic Blue brushes with the Malibu C Head Lab Intro Kit (£99 + VAT). Runs to 20 Jan 2027. | Confirmed (codes to come from Passion4hair) |
-| 6 | Thu 17 Dec | Trichollective | A front-desk Christmas gift idea from Karley's column | Confirmed |
+| 6 | Thu 17 Dec | Mediceuticals (supplied by Scalp Solutions), @mediceuticalsuk | Extra 15% off Mediceuticals trade prices | Confirmed. Moved from door 8 on 3 Dec so clients can order before Scalp Solutions closes for Christmas. Brand it as Mediceuticals, not Scalp Solutions. Alex Simpson (Alexs@scalpsolutions.uk.com) handles their digital and tags. |
 | 7 | Fri 18 Dec | Kiera SI | Two months free when you sign up for a year, with setup included | Confirmed |
-| 8 | Sat 19 Dec | Scalp Solutions (Mediceuticals), @mediceuticalsuk | Extra 15% off Mediceuticals trade prices | Confirmed 2 Dec |
+| 8 | Sat 19 Dec | Trichollective | A front-desk Christmas gift idea from Karley's column | Confirmed |
 | 9 | Sun 20 Dec | **TBC brand**, otherwise client guides | Free guides to share with clients | Held for a brand |
 | 10 | Mon 21 Dec | Trichollective | Invite a colleague | Confirmed |
 | 11 | Tue 22 Dec | Trichollective | Trichollective UK, 26 April 2027, Whittlebury Hall | Confirmed |
@@ -108,9 +108,9 @@ Every day: one feed post or reel at **7:30am UK** (the member email goes at 7:30
 | Mon 14 | 3 | "Help Little Lady Locks give a child their hair back this Christmas." |
 | Tue 15 | 4 | "Save 10% on PRP or microneedling training with PRP Pure." |
 | Wed 16 | 5 | "Buy a Malibu C scalp favourite from Passion4hair and receive a free gift with it." |
-| Thu 17 | 6 | "Put one gift on your front desk that the buyer can explain in a sentence." |
+| Thu 17 | 6 | "Take an extra 15% off Mediceuticals trade prices before Christmas." |
 | Fri 18 | 7 | "Let Kiera SI answer the phone while you are with a client, with two months free when you sign up for a year." |
-| Sat 19 | 8 | "Take an extra 15% off Mediceuticals trade prices with Scalp Solutions." |
+| Sat 19 | 8 | "Put one gift on your front desk that the buyer can explain in a sentence." |
 | Sun 20 | 9 | TBC brand, otherwise "Give clients a free guide they can read at home over Christmas." |
 | Mon 21 | 10 | "Invite a colleague who would love being part of Trichollective." |
 | Tue 22 | 11 | "Save your place at Trichollective UK on 26 April 2027." |
@@ -143,6 +143,6 @@ Day 3 (Little Lady Locks): this is a charity we support, so never label it spons
 - [ ] Secret Hair Solutions has approved its door wording, logo and colours (PRP Pure approved 3 Dec).
 - [x] PRP Pure confirmed on 3 Dec that the code is **Tricho10**, and George is happy with the door.
 - [ ] Secret Hair Solutions has confirmed "NORDISK Volume Tops" is the right product name (it is not on their website yet) and sent their Instagram handle.
-- [ ] Ashley has sent photographs with permission, and approved the Little Lady Locks wording.
+- [x] Ashley sent photographs, the logo and the Dear Santa appeal link on 3 Dec (in `public/partners/little-lady-locks`; the appeal banner is `dear-santa-appeal.jpg`). Door 3 links to https://www.justgiving.com/campaign/help-little-lady-locks.
 - [ ] The three TBC doors are either filled by a confirmed brand or left as the Trichollective content.
 - [ ] Karley has approved the countdown posts.
