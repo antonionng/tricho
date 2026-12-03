@@ -146,7 +146,7 @@ export const ADVENT_DOORS: AdventDoor[] = [
     title: "Save 10% on PRP or microneedling training with PRP Pure.",
     body: "PRP Pure trains practitioners in platelet-rich plasma and microneedling, and supplies UK-made PRP kits and centrifuges. Quote the code when you contact them to book and the discount comes off your course.",
     brand: PRP_PURE,
-    code: "Tticho10",
+    code: "Tricho10",
     redeem: "Contact PRP Pure directly and quote the code when you book.",
     terms: "Applies to PRP or microneedling training booked directly with PRP Pure.",
     cta: { label: "Visit PRP Pure", href: "https://prppure.com" },

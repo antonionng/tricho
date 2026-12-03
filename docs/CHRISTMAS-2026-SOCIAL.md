@@ -140,8 +140,8 @@ Day 3 (Little Lady Locks): this is a charity we support, so never label it spons
 
 ## Before anything is posted
 
-- [ ] Secret Hair Solutions and PRP Pure have approved their door wording, logo and colours.
-- [ ] PRP Pure has confirmed how the code should be written. Their email spelt it **Tticho10**; confirm it is not meant to be Tricho10.
+- [ ] Secret Hair Solutions has approved its door wording, logo and colours (PRP Pure approved 3 Dec).
+- [x] PRP Pure confirmed on 3 Dec that the code is **Tricho10**, and George is happy with the door.
 - [ ] Secret Hair Solutions has confirmed "NORDISK Volume Tops" is the right product name (it is not on their website yet) and sent their Instagram handle.
 - [ ] Ashley has sent photographs with permission, and approved the Little Lady Locks wording.
 - [ ] The three TBC doors are either filled by a confirmed brand or left as the Trichollective content.
