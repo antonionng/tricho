@@ -4,7 +4,7 @@ Handover for the social agent. Everything here is agreed unless it is marked **T
 
 ## What the campaign is
 
-Trichollective's **12 Days of Christmas** is a gift a day for hair and scalp professionals, from **Saturday 12 to Wednesday 23 December 2026**. The doors live inside **the Christmas edition of Trichozette** (Edition 10, out Tuesday 1 December). One door opens each morning at midnight UK time. The short link **trichollective.net/christmas** takes people straight to the doors in the edition. Behind each door is an offer from a brand we trust, something to learn, or a little help for the year ahead.
+Trichollective's **12 Days of Christmas** is a gift a day for hair and scalp professionals, from **Saturday 12 to Wednesday 23 December 2026**. The doors live inside **the Christmas edition of Trichozette** (Edition 10, out Friday 4 December). One door opens each morning at midnight UK time. The short link **trichollective.net/christmas** takes people straight to the doors in the edition. Behind each door is an offer from a brand we trust, something to learn, or a little help for the year ahead.
 
 Social runs for **the whole of December, one post a day (31 posts)**, in three phases:
 
@@ -85,10 +85,10 @@ Handles: PRP Pure `@prppure`, Little Lady Locks `@littleladylocks`, Secret Hair 
 
 | Date | Post | Headline (one sentence) | Format |
 |---|---|---|---|
-| Tue 1 | Christmas edition out + announcement | "The Christmas edition of Trichozette is out, and from 12 December it opens one gift a day for the people who look after hair and scalps." | Reel: the cover, then twelve closed doors in the snow |
+| Tue 1 | Twelve days of gifts are coming | "From 12 December, Trichollective opens one gift a day for the people who look after hair and scalps." | Reel: twelve closed doors in the snow |
 | Wed 2 | How it works | "Claiming a gift takes less than a minute with a free Trichollective account." | Carousel: the three steps |
 | Thu 3 | Why we are doing it | "This is our thank you for everything you have done for your clients this year." | Karley to camera |
-| Fri 4 | Sign-up push | "Create your free account now, so you are ready when the first door opens." | Static, link in bio |
+| Fri 4 | Christmas edition out + announcement | "The Christmas edition of Trichozette is out, and from 12 December it opens one gift a day for the people who look after hair and scalps. Create your free account now, so you are ready when the first door opens." | Reel: the cover, then the doors. If the edition slips, post this on the day it goes live. |
 | Sat 5 | Tease the brands | "Brands we trust have each put a gift behind a door for you." | Reel: doors ajar with light, no logos |
 | Sun 6 | Email push | "We will email you each gift on the morning its door opens." | Static |
 | Mon 7 | Charity tease | "One door supports children who have lost their hair." | Static, no name yet |

@@ -22,7 +22,7 @@ export const editionsD: Edition[] = [
     coverTone: "dark",
     festive: "christmas",
     audience: ["cosmetic", "clinical", "medical"],
-    published: "2026-12-01",
+    published: "2026-12-04",
     pages: [
       {
         kind: "letter",
@@ -161,61 +161,7 @@ export const editionsD: Edition[] = [
           },
         ],
       },
-      {
-        // Abigail Bond's written answers of 18 November 2026, forwarded by Karley. Spelling and punctuation
-        // tidied only, as Abigail asked. Karley promised Abigail sight of the finished article before publication.
-        kind: "article",
-        kicker: "The patient perspective",
-        title: "Abigail Bond wants every professional to remember that kindness matters most.",
-        standfirst:
-          "Abigail was the first patient perspective speaker at the very first Trichollective event. Six years into her own hair loss journey, she tells us what helped, what didn't, and what she wishes every hairdresser, trichologist and doctor understood.",
-        imageKey: "hairDetail",
-        blocks: [
-          {
-            type: "p",
-            text: "“My name is Abigail Bond. Around six years ago I began to lose my hair and was diagnosed with alopecia. GPs were not very interested and just wanted to prescribe me creams. Meanwhile I was losing all my hair. I spent hours researching, not giving up hope even though I felt pretty hopeless. Unfortunately, in the eyes of the UK, alopecia is seen as a cosmetic issue. I eventually started a JAK inhibitor in January 2025.”",
-          },
-          { type: "h", text: "Losing her hair, and finding her confidence again" },
-          {
-            type: "p",
-            text: "“Hair loss to begin with really affected my confidence, and I remember thinking, how will I survive? My hair was a huge part of my identity. But then I found my first wig and it changed everything. I found all my confidence again, and I wished I had done it sooner.”",
-          },
-          {
-            type: "p",
-            text: "“Wearing wigs was a game changer for me, but you have to find the right one. I tried on so many bad ones in the early days.”",
-          },
-          { type: "pull", text: "We just need kindness, emotional support and compassion." },
-          { type: "h", text: "Looking for support" },
-          {
-            type: "p",
-            text: "“I would say there is little to no support, sadly, through GPs. I was lucky enough to find Tina at Christos Hair Loss Group, who finally gave me light and hope after everything.”",
-          },
-          { type: "h", text: "What she wishes professionals understood" },
-          {
-            type: "p",
-            text: "“That we just need kindness, emotional support and compassion. People are often uncomfortable around women with no hair, and that makes us feel uncomfortable too.”",
-          },
-          {
-            type: "callout",
-            title: "Abigail's advice for your next appointment",
-            text: "“Always have a closed-off space, so people can feel confident sitting in their hair loss. Give longer appointments that don't feel rushed, and don't push products on people.”",
-          },
-          { type: "h", text: "Telling her story at the first Trichollective event" },
-          {
-            type: "p",
-            text: "“It was liberating. It gave me a huge confidence boost and really emphasised that everything happens for a reason. Sometimes we try so hard to make sense of something that has no sense, but I strongly believe that when you figure out the why, it can open up a whole new side of meaning.”",
-          },
-          { type: "h", text: "To anyone at the beginning" },
-          {
-            type: "p",
-            text: "“Give yourself patience and time. It's so scary and overwhelming, but it does get easier. There are more options now too, so never give up.”",
-          },
-          {
-            type: "p",
-            text: "“Your hair doesn't define you. You are in control, and hair loss doesn't stop you from achieving everything in life that you want unless you let it. Sit in the feelings, work through them and find your confidence. Find your community online, because it helps so much. Reach out to other people who are going through the same thing and understand what you're feeling.”",
-          },
-        ],
-      },
+      // Abigail Bond's patient perspective (ABIGAIL_BOND_PAGE, below) goes back here, after Pride of the Industry, once she approves it.
       {
         kind: "article",
         kicker: "Secret Recovery",
@@ -489,3 +435,63 @@ export const editionsD: Edition[] = [
     ],
   },
 ];
+
+/**
+ * Abigail Bond's patient perspective, held out of the Christmas edition until she approves it.
+ * To publish it, put `ABIGAIL_BOND_PAGE` back in the edition's pages after Pride of the Industry.
+ */
+export const ABIGAIL_BOND_PAGE: Edition["pages"][number] = {
+    // Abigail Bond's written answers of 18 November 2026, forwarded by Karley. Spelling and punctuation
+    // tidied only, as Abigail asked. Karley promised Abigail sight of the finished article before publication.
+    kind: "article",
+    kicker: "The patient perspective",
+    title: "Abigail Bond wants every professional to remember that kindness matters most.",
+    standfirst:
+      "Abigail was the first patient perspective speaker at the very first Trichollective event. Six years into her own hair loss journey, she tells us what helped, what didn't, and what she wishes every hairdresser, trichologist and doctor understood.",
+    imageKey: "hairDetail",
+    blocks: [
+      {
+        type: "p",
+        text: "“My name is Abigail Bond. Around six years ago I began to lose my hair and was diagnosed with alopecia. GPs were not very interested and just wanted to prescribe me creams. Meanwhile I was losing all my hair. I spent hours researching, not giving up hope even though I felt pretty hopeless. Unfortunately, in the eyes of the UK, alopecia is seen as a cosmetic issue. I eventually started a JAK inhibitor in January 2025.”",
+      },
+      { type: "h", text: "Losing her hair, and finding her confidence again" },
+      {
+        type: "p",
+        text: "“Hair loss to begin with really affected my confidence, and I remember thinking, how will I survive? My hair was a huge part of my identity. But then I found my first wig and it changed everything. I found all my confidence again, and I wished I had done it sooner.”",
+      },
+      {
+        type: "p",
+        text: "“Wearing wigs was a game changer for me, but you have to find the right one. I tried on so many bad ones in the early days.”",
+      },
+      { type: "pull", text: "We just need kindness, emotional support and compassion." },
+      { type: "h", text: "Looking for support" },
+      {
+        type: "p",
+        text: "“I would say there is little to no support, sadly, through GPs. I was lucky enough to find Tina at Christos Hair Loss Group, who finally gave me light and hope after everything.”",
+      },
+      { type: "h", text: "What she wishes professionals understood" },
+      {
+        type: "p",
+        text: "“That we just need kindness, emotional support and compassion. People are often uncomfortable around women with no hair, and that makes us feel uncomfortable too.”",
+      },
+      {
+        type: "callout",
+        title: "Abigail's advice for your next appointment",
+        text: "“Always have a closed-off space, so people can feel confident sitting in their hair loss. Give longer appointments that don't feel rushed, and don't push products on people.”",
+      },
+      { type: "h", text: "Telling her story at the first Trichollective event" },
+      {
+        type: "p",
+        text: "“It was liberating. It gave me a huge confidence boost and really emphasised that everything happens for a reason. Sometimes we try so hard to make sense of something that has no sense, but I strongly believe that when you figure out the why, it can open up a whole new side of meaning.”",
+      },
+      { type: "h", text: "To anyone at the beginning" },
+      {
+        type: "p",
+        text: "“Give yourself patience and time. It's so scary and overwhelming, but it does get easier. There are more options now too, so never give up.”",
+      },
+      {
+        type: "p",
+        text: "“Your hair doesn't define you. You are in control, and hair loss doesn't stop you from achieving everything in life that you want unless you let it. Sit in the feelings, work through them and find your confidence. Find your community online, because it helps so much. Reach out to other people who are going through the same thing and understand what you're feeling.”",
+      },
+    ],
+};
