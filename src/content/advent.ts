@@ -94,6 +94,13 @@ const PASSION4HAIR: AdventBrand = {
   website: "https://www.passion4hair.com",
 };
 
+const SCALP_SOLUTIONS: AdventBrand = {
+  name: "Scalp Solutions",
+  accent: "#1E2A38",
+  website: "https://scalpsolutions.uk.com",
+  instagram: "mediceuticalsuk",
+};
+
 const LITTLE_LADY_LOCKS: AdventBrand = {
   name: "Little Lady Locks",
   accent: "#D4007A",
@@ -194,12 +201,16 @@ export const ADVENT_DOORS: AdventDoor[] = [
   },
   {
     day: 8,
-    kind: "trichollective",
-    reserved: true,
-    headline: "Learn",
-    title: "Earn CPD over the holidays at your own pace.",
-    body: "Our courses are written by practitioners for people who work with hair and scalp, and each one comes with a certificate you can show clients. Start one this weekend and finish it before the new year.",
-    cta: { label: "Browse courses", href: "/courses" },
+    kind: "brand",
+    headline: "Extra 15% off",
+    title: "Take an extra 15% off Mediceuticals trade prices with Scalp Solutions.",
+    body: "Scalp Solutions is the UK home of Mediceuticals, the professional scalp and hair care range used in salons and trichology clinics. Order before the end of January and the extra discount comes off trade prices across the whole range, for new and existing Scalp Solutions clients.",
+    brand: SCALP_SOLUTIONS,
+    code: "TrichoX2026",
+    redeem: "Call Scalp Solutions on 0161 727 7072 or email info@scalpsolutions.uk.com and quote the code when you order.",
+    // As sent by Heidi Weir at Scalp Solutions on 2 December 2026.
+    terms: "Available to new and existing clients. Orders must be paid in full on or before 31 January 2027. Cannot be used with any other offer.",
+    cta: { label: "Visit Scalp Solutions", href: "https://scalpsolutions.uk.com" },
   },
   {
     day: 9,

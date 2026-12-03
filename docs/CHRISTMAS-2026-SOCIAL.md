@@ -55,7 +55,7 @@ Match the calendar in the Christmas edition, which is in Trichollective's own bl
 - The door swings open on its left hinge to the partner's colour and logo, with white light and sparks.
 
 - Daily door reveal: a short reel or animated post of the numbered door swinging open to the brand's colour and logo, with the offer headline. Screen-record the real door on `/christmas?day=N` (staff preview, signed in) if that is quickest.
-- Brand colours for the open door: Secret Hair Solutions deep green `#29382F` with blush `#EBCCC2`; PRP Pure dark red `#3A0D0D` with their red `#FF0000`; Passion4hair deep purple `#3B2A63` with their purple `#6B4BA1`; Kiera SI black `#0B0B0B`; Little Lady Locks pink `#D4007A`.
+- Brand colours for the open door: Secret Hair Solutions deep green `#29382F` with blush `#EBCCC2`; PRP Pure dark red `#3A0D0D` with their red `#FF0000`; Passion4hair deep purple `#3B2A63` with their purple `#6B4BA1`; Kiera SI black `#0B0B0B`; Little Lady Locks pink `#D4007A`; Scalp Solutions navy `#1E2A38`.
 - Use each brand's own logo unaltered. Ask before using a brand's product photography.
 
 ## The doors
@@ -69,13 +69,13 @@ Match the calendar in the Christmas edition, which is in Trichollective's own bl
 | 5 | Wed 16 Dec | Passion4hair | A free 6 oz Malibu C Scalp Scrub with the 16 oz (£26 + VAT), and two free EMME Nordic Blue brushes with the Malibu C Head Lab Intro Kit (£99 + VAT). Runs to 20 Jan 2027. | Confirmed (codes to come from Passion4hair) |
 | 6 | Thu 17 Dec | Trichollective | A front-desk Christmas gift idea from Karley's column | Confirmed |
 | 7 | Fri 18 Dec | Kiera SI | Two months free when you sign up for a year, with setup included | Confirmed |
-| 8 | Sat 19 Dec | **TBC brand**, otherwise CPD courses | Earn CPD over the holidays | Held for a brand |
+| 8 | Sat 19 Dec | Scalp Solutions (Mediceuticals), @mediceuticalsuk | Extra 15% off Mediceuticals trade prices | Confirmed 2 Dec |
 | 9 | Sun 20 Dec | **TBC brand**, otherwise client guides | Free guides to share with clients | Held for a brand |
 | 10 | Mon 21 Dec | Trichollective | Invite a colleague | Confirmed |
 | 11 | Tue 22 Dec | Trichollective | Trichollective UK, 26 April 2027, Whittlebury Hall | Confirmed |
 | 12 | Wed 23 Dec | Trichollective | Thank you from Karley | Confirmed |
 
-Brands invited and not yet confirmed: Scalp Solutions, Trua Hair. **Do not name them** until they are confirmed here. The source of truth for door content is `src/content/advent.ts`.
+Brands invited and not yet confirmed: Trua Hair. **Do not name them** until they are confirmed here. The source of truth for door content is `src/content/advent.ts`.
 
 Handles: PRP Pure `@prppure`, Little Lady Locks `@littleladylocks`, Secret Hair Solutions **TBC** (ask Peter and Oliver), Kiera SI **TBC**.
 
@@ -110,7 +110,7 @@ Every day: one feed post or reel at **7:30am UK** (the member email goes at 7:30
 | Wed 16 | 5 | "Buy a Malibu C scalp favourite from Passion4hair and receive a free gift with it." |
 | Thu 17 | 6 | "Put one gift on your front desk that the buyer can explain in a sentence." |
 | Fri 18 | 7 | "Let Kiera SI answer the phone while you are with a client, with two months free when you sign up for a year." |
-| Sat 19 | 8 | TBC brand, otherwise "Earn CPD over the holidays at your own pace." |
+| Sat 19 | 8 | "Take an extra 15% off Mediceuticals trade prices with Scalp Solutions." |
 | Sun 20 | 9 | TBC brand, otherwise "Give clients a free guide they can read at home over Christmas." |
 | Mon 21 | 10 | "Invite a colleague who would love being part of Trichollective." |
 | Tue 22 | 11 | "Save your place at Trichollective UK on 26 April 2027." |
