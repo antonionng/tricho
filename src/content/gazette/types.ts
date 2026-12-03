@@ -50,7 +50,7 @@ export type Page =
   /** A full-bleed photographic spread. */
   | { kind: "image"; imageKey: ImageKey; caption: string }
   /** Facts at a glance: programme notes, a protocol, a timeline. */
-  | { kind: "glance"; kicker: string; title: string; rows: { label: string; value: string }[] }
+  | { kind: "glance"; kicker: string; title: string; rows: { label: string; value: string; /** Where the row leads, e.g. an event page. */ href?: string }[] }
   | { kind: "interactive"; kicker: string; title: string; intro: string; blocks: Block[] }
   /** Real, sourced news. Filled automatically from src/content/news.ts. */
   | { kind: "news"; kicker: string; title: string; intro: string; items: import("@/content/news").NewsItem[] }

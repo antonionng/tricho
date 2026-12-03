@@ -167,7 +167,14 @@ function Glance({ page, index }: { page: Extract<Page, { kind: "glance" }>; inde
               <li className="grid gap-3 border-b border-white/15 py-7 md:grid-cols-12 md:gap-8">
                 <span className="mag-didone text-[44px] leading-none text-white/35 md:col-span-1">{String(i + 1).padStart(2, "0")}</span>
                 <p className="mag-caps text-[10px] text-white/60 md:col-span-3 md:pt-3">{r.label}</p>
-                <p className="mag-serif text-[19px] leading-[1.55] text-white/90 md:col-span-8 md:pt-1">{r.value}</p>
+                <div className="md:col-span-8 md:pt-1">
+                  <p className="mag-serif text-[19px] leading-[1.55] text-white/90">{r.value}</p>
+                  {r.href ? (
+                    <Link href={r.href} className="mag-caps mt-4 inline-flex items-center gap-2 border-b border-white/40 pb-1 text-[10px] text-white transition hover:border-white">
+                      Reserve your place <ArrowRight className="h-3 w-3" aria-hidden />
+                    </Link>
+                  ) : null}
+                </div>
               </li>
             </Rise>
           ))}

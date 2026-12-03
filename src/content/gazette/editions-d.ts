@@ -404,19 +404,19 @@ export const editionsD: Edition[] = [
         ],
       },
       {
-        // Proposed programme: topics and guest presenters to be confirmed by Karley before the events are created.
+        // Events created 3 December 2026 with topics only; presenters to be added once Karley confirms them.
         kind: "glance",
         kicker: "Masterclass programme",
         title: "A live masterclass every month takes you from December to June.",
         rows: [
-          { label: "Wednesday 16 December, 7pm", value: "Laser, LED and dose: understanding the specifications, with Adam Bond and Karley Weir. Sponsored by LIVDOR." },
-          { label: "Wednesday 20 January, 7pm", value: "Hair loss after cancer treatment: the first appointment and the choices in hair replacement." },
-          { label: "Wednesday 17 February, 7pm", value: "Clarifying and chelating: explaining mineral build-up to a client in words they can follow." },
-          { label: "Wednesday 17 March, 7pm", value: "When to refer: recognising the scalp concerns that need a medical opinion." },
-          { label: "Wednesday 21 April, 7pm", value: "Introducing a Head Spa service: consultation, pricing and aftercare." },
-          { label: "Monday 26 April", value: "Trichollective UK 2027 at Whittlebury Hall, a full day in person." },
-          { label: "Wednesday 19 May, 7pm", value: "Supporting children and young people who are experiencing hair loss." },
-          { label: "Wednesday 17 June, 7pm", value: "Reading the evidence: how to assess a claim about a device or an ingredient." },
+          { label: "Wednesday 16 December, 7pm", value: "Laser, LED and dose: understanding the specifications, with Adam Bond and Karley Weir. Sponsored by LIVDOR.", href: "/events/laser-led-and-dose" },
+          { label: "Wednesday 20 January, 7pm", value: "Hair loss after cancer treatment: the first appointment and the choices in hair replacement.", href: "/events/masterclass-hair-loss-after-cancer-treatment" },
+          { label: "Wednesday 17 February, 7pm", value: "Clarifying and chelating: explaining mineral build-up to a client in words they can follow.", href: "/events/masterclass-clarifying-and-chelating" },
+          { label: "Wednesday 17 March, 7pm", value: "When to refer: recognising the scalp concerns that need a medical opinion.", href: "/events/masterclass-when-to-refer" },
+          { label: "Wednesday 21 April, 7pm", value: "Introducing a Head Spa service: consultation, pricing and aftercare.", href: "/events/masterclass-introducing-a-head-spa-service" },
+          { label: "Monday 26 April", value: "Trichollective UK 2027 at Whittlebury Hall, a full day in person.", href: "/events/trichollective-uk-2027" },
+          { label: "Wednesday 19 May, 7pm", value: "Supporting children and young people who are experiencing hair loss.", href: "/events/masterclass-supporting-children-with-hair-loss" },
+          { label: "Wednesday 16 June, 7pm", value: "Reading the evidence: how to assess a claim about a device or an ingredient.", href: "/events/masterclass-reading-the-evidence" },
           { label: "How to join", value: "Masterclasses are live online and free for members, with every recording kept on Trichollective TV. Reserve your place at trichollective.net/events." },
         ],
       },
