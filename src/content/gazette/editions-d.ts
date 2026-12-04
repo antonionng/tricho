@@ -12,6 +12,8 @@ export const editionsD: Edition[] = [
   {
     number: 10,
     slug: "the-christmas-edition",
+    // Open to everyone, so the 12 Days of Christmas can bring new people in.
+    openToAll: true,
     title: "The Christmas edition",
     fade: "Out and about with Trichollective, and twelve days of gifts for our community.",
     theme: "Christmas",

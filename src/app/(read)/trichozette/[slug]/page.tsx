@@ -52,7 +52,7 @@ export default async function EditionPage({
   const [ctx, editions, archive] = await Promise.all([getMemberContext(), getEditions(), getArchive()]);
   // A private review link shows the whole edition to whoever holds it, signed in or not.
   const review = await isReviewLink(searchParams);
-  const full = canReadInFull(ctx) || review;
+  const full = canReadInFull(ctx) || review || !!edition.openToAll;
 
   // Gated pages never leave the server for readers without access: only their titles do.
   // The gate carries the ways to join, so the edition's own join page isn't listed among them.
