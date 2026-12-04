@@ -7,6 +7,9 @@ import { site } from "@/config/site";
 import { longDate } from "@/components/members/format";
 import { signOutAction } from "./profile/actions";
 import { unreadReferrals } from "./referrals/_data";
+import { ChristmasBar } from "@/components/advent/ChristmasBar";
+import { ADVENT_DAYS, ADVENT_START } from "@/content/advent";
+import { ADVENT_PATH, CHRISTMAS_SEASON_ENDS } from "@/lib/advent";
 
 export const metadata = { robots: { index: false, follow: false } };
 
@@ -56,6 +59,7 @@ export default async function MembersLayout({ children }: { children: React.Reac
       image={account?.image}
       unread={unread}
       messages={unreadMessages} referrals={referrals} isAdmin={ctx.isAdmin || ctx.unlocked} business={business}>
+      <ChristmasBar start={ADVENT_START} days={ADVENT_DAYS} ends={CHRISTMAS_SEASON_ENDS} path={ADVENT_PATH} />
       {children}
     </MemberShell>
   );

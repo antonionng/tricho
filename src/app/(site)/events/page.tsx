@@ -16,6 +16,7 @@ import { images, img } from "@/content/images";
 import { prisma } from "@/lib/prisma";
 import { breadcrumbLd, JsonLd, pageMetadata } from "@/lib/seo";
 import { site } from "@/config/site";
+import { ChristmasFeature } from "@/components/advent/ChristmasFeature";
 
 export const revalidate = 300;
 
@@ -78,6 +79,8 @@ export default async function EventsPage() {
         imageClassName="mag-bw object-top"
         crumbs={crumbs}
       />
+
+      <ChristmasFeature source="events" eyebrow="Online, every morning from 12 to 23 December" />
 
       {/* Upcoming */}
       <Section>

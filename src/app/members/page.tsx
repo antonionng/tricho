@@ -23,6 +23,7 @@ import { loadApplicant } from "./profile/verification/applicant";
 import { prisma } from "@/lib/prisma";
 import { professionById } from "@/config/rooms";
 import { cn } from "@/lib/utils";
+import { ChristmasFeature } from "@/components/advent/ChristmasFeature";
 
 export const metadata = { title: "Today" };
 
@@ -137,6 +138,8 @@ export default async function TodayPage({ searchParams }: { searchParams: Promis
           )}
         </div>
       </header>
+
+      <ChristmasFeature source="portal" />
 
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_320px] lg:gap-10">
         <div className="flex min-w-0 flex-col gap-4">
