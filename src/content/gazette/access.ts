@@ -1,6 +1,7 @@
 /**
  * Who reads Trichozette editions in full. Everyone else reads the first PUBLIC_PREVIEW_PAGES
- * pages and then meets the gate, which invites them to the cheapest way in.
+ * pages and then meets the gate, which invites them to the cheapest way in. A partner's
+ * pages (kind "partner") are the exception: they are open to everyone in every edition.
  *   "open"      everyone, signed in or not
  *   "accounts"  anyone with a Trichollective account, including free directory accounts
  *   "members"   paying members only

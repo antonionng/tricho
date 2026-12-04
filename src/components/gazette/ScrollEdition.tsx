@@ -1,5 +1,8 @@
 "use client";
 
+import { AdventSection } from "@/components/advent/AdventSection";
+import { Baubles, CandyStripe, GiftRibbon, Holly, LightString, PineGarland, Stars, TreeCluster, Wreath } from "@/components/advent/Festive";
+import { Snow } from "@/components/advent/Snow";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
@@ -18,6 +21,34 @@ import { gazetteFonts } from "./fonts";
 import { cn } from "@/lib/utils";
 
 const DISCIPLINE = { cosmetic: "Cosmetic", clinical: "Clinical · Trichology", medical: "Medical" } as const;
+
+/** One Christmas touch for the top of a page, chosen by the kind of page so no two neighbours match. */
+function FestiveTrim({ kind, n }: { kind: Page["kind"]; n: number }) {
+  const top = "pointer-events-none absolute z-10";
+  switch (kind) {
+    case "letter":
+      return <Holly className={cn(top, "left-1/2 top-6 h-14 w-24 -translate-x-1/2 md:top-12")} />;
+    case "perspectives":
+      return <Baubles className={cn(top, "right-4 top-0 h-[92px] w-40 sm:right-12 sm:h-[124px] sm:w-[216px]")} />;
+    case "glance":
+      return <Stars className={cn(top, "right-4 top-6 h-20 w-40 sm:right-14 sm:h-24 sm:w-48")} />;
+    case "interactive":
+      return <CandyStripe className={cn(top, "inset-x-0 top-0")} />;
+    case "cta":
+      return <GiftRibbon className={cn(top, "inset-x-0 top-0")} />;
+    case "news":
+      return <PineGarland swags={3} className={cn(top, "inset-x-0 top-0")} />;
+    default:
+      // Articles take turns: a pine garland, hanging baubles, then a candy stripe.
+      return n % 3 === 0 ? (
+        <PineGarland swags={3} className={cn(top, "inset-x-0 top-0")} />
+      ) : n % 3 === 1 ? (
+        <Baubles className={cn(top, "right-4 top-0 h-[92px] w-40 sm:right-12 sm:h-[124px] sm:w-[216px]")} />
+      ) : (
+        <CandyStripe className={cn(top, "inset-x-0 top-0")} />
+      );
+  }
+}
 
 /* ------------------------------------------------------------------ */
 /* Sections                                                            */
@@ -136,7 +167,14 @@ function Glance({ page, index }: { page: Extract<Page, { kind: "glance" }>; inde
               <li className="grid gap-3 border-b border-white/15 py-7 md:grid-cols-12 md:gap-8">
                 <span className="mag-didone text-[44px] leading-none text-white/35 md:col-span-1">{String(i + 1).padStart(2, "0")}</span>
                 <p className="mag-caps text-[10px] text-white/60 md:col-span-3 md:pt-3">{r.label}</p>
-                <p className="mag-serif text-[19px] leading-[1.55] text-white/90 md:col-span-8 md:pt-1">{r.value}</p>
+                <div className="md:col-span-8 md:pt-1">
+                  <p className="mag-serif text-[19px] leading-[1.55] text-white/90">{r.value}</p>
+                  {r.href ? (
+                    <Link href={r.href} className="mag-caps mt-4 inline-flex items-center gap-2 border-b border-white/40 pb-1 text-[10px] text-white transition hover:border-white">
+                      Reserve your place <ArrowRight className="h-3 w-3" aria-hidden />
+                    </Link>
+                  ) : null}
+                </div>
               </li>
             </Rise>
           ))}
@@ -254,6 +292,8 @@ function Section({ edition, page, index, articleCount, signedIn }: { edition: Ed
       return <Partners page={page} index={index} />;
     case "partner":
       return <PartnerFeature page={page} index={index} />;
+    case "advent":
+      return <AdventSection page={page} index={index} slug={edition.slug} />;
     case "cta":
       return <JoinCta page={page} index={index} slug={edition.slug} signedIn={signedIn} />;
   }
@@ -329,6 +369,21 @@ export function ScrollEdition({
       {/* Cover */}
       <ParallaxImage src={img(cover, 2200)} alt={cover.alt} className="h-[100svh]" priority strength={0.12}>
         <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/5 to-black/70" />
+        {edition.festive === "christmas" && (
+          <>
+            <Snow className="pointer-events-none absolute inset-0 h-full w-full" />
+            {/* Fairy lights along the very top edge, shallow enough to stay clear of the bar's links. */}
+            <LightString swags={3} depth={10} className="absolute inset-x-0 -top-1.5 flex sm:hidden" />
+            <LightString swags={6} depth={12} className="absolute inset-x-0 -top-1.5 hidden sm:flex" />
+            {/* Kept clear of the sponsor's mark, which sits in the bottom-right corner. */}
+            <TreeCluster
+              className={cn(
+                "pointer-events-none absolute right-8 hidden opacity-95 md:block lg:right-14 [@media(max-height:720px)]:hidden",
+                edition.supportedBy ? "bottom-52 h-[150px] w-[160px] [@media(max-height:860px)]:hidden" : "bottom-24 h-[190px] w-[200px]"
+              )}
+            />
+          </>
+        )}
         <div className="absolute inset-x-0 top-16 flex justify-between px-5 mag-caps text-[9px] text-white/80 sm:px-10 sm:text-[10px]">
           <span>{editionLabel(edition)}</span>
           <span>{published}</span>
@@ -352,7 +407,10 @@ export function ScrollEdition({
               ))}
             </div>
           )}
-          <p className="mag-caps text-[10px] text-white/75">{edition.theme}</p>
+          <p className="mag-caps flex items-center gap-3 text-[10px] text-white/75">
+            {edition.festive === "christmas" && <Wreath className="h-12 w-10" />}
+            {edition.theme}
+          </p>
           <p className="mag-didone mt-3 font-medium leading-[0.86] tracking-[-0.025em]" style={{ fontSize: "min(14vw, 11svh)" }}>
             {edition.title}
           </p>
@@ -412,7 +470,15 @@ export function ScrollEdition({
       {/* Features */}
       {edition.pages.map((page, i) => {
         const n = page.kind === "article" ? articles++ : articles;
-        return <Section key={i} edition={edition} page={page} index={i} articleCount={n} signedIn={signedIn} />;
+        const section = <Section key={i} edition={edition} page={page} index={i} articleCount={n} signedIn={signedIn} />;
+        // The Christmas edition gives each page its own small trim. Partner pages keep the partner's own look.
+        if (edition.festive !== "christmas" || page.kind === "partner" || page.kind === "advent") return section;
+        return (
+          <div key={i} className="festive-page">
+            {section}
+            <FestiveTrim kind={page.kind} n={i} />
+          </div>
+        );
       })}
 
       {/* Sources */}

@@ -50,7 +50,7 @@ export type Page =
   /** A full-bleed photographic spread. */
   | { kind: "image"; imageKey: ImageKey; caption: string }
   /** Facts at a glance: programme notes, a protocol, a timeline. */
-  | { kind: "glance"; kicker: string; title: string; rows: { label: string; value: string }[] }
+  | { kind: "glance"; kicker: string; title: string; rows: { label: string; value: string; /** Where the row leads, e.g. an event page. */ href?: string }[] }
   | { kind: "interactive"; kicker: string; title: string; intro: string; blocks: Block[] }
   /** Real, sourced news. Filled automatically from src/content/news.ts. */
   | { kind: "news"; kicker: string; title: string; intro: string; items: import("@/content/news").NewsItem[] }
@@ -80,18 +80,29 @@ export type Page =
       theme?: { paper: string; ink: string; accent: string; /** Text on the accent, when ink is too dark against it. */ onAccent?: string; sans?: boolean };
       imageKey?: ImageKey;
       blocks: Block[];
+      /** An interactive explainer shown before the story. Screen only; print keeps the words. */
+      explainer?: "laser-led";
+      /** More of the partner's own photographs, shown as a strip after the story. */
+      gallery?: ImageKey[];
       /** Short facts shown beside the story. */
-      facts?: { label: string; value: string }[];
+      facts?: { label: string; value: string; /** Where the fact leads, e.g. "/partners/livdor" or "#laser-and-led". */ href?: string }[];
+      /** A name other pages can link to, e.g. "laser-and-led" for "#laser-and-led". */
+      anchor?: string;
       /** A plain statement of any connection between the partner and Trichollective. */
       disclosure?: string;
       /** The label on the page. Defaults to "Partner feature"; charities use "Charity feature" and are never labelled sponsored. */
       label?: string;
     }
+  /**
+   * The 12 Days of Christmas calendar (src/content/advent.ts): one door a day, opened and claimed
+   * inside the edition. `live` is filled on the server for each reader and never written by hand.
+   */
+  | { kind: "advent"; kicker: string; title: string; intro: string; live?: import("@/lib/advent").AdventLive }
   /** Join as a member or list a business. Shown to everyone, including readers without membership. */
   | { kind: "cta"; kicker: string; title: string; intro: string; blocks: Block[]; offers: ("account" | "member" | "business")[] };
 
 /** Page kinds that only built-in editions use. Studio cannot write them, so they have no form or schema there. */
-export type BuiltInOnlyKind = "gallery" | "people" | "partners" | "partner" | "cta";
+export type BuiltInOnlyKind = "gallery" | "people" | "partners" | "partner" | "advent" | "cta";
 
 export type Edition = {
   number: number;
@@ -120,6 +131,8 @@ export type Edition = {
    * the contents and the share card. Logo and partner-page link are filled from the Partner table.
    */
   supportedBy?: { name: string; slug?: string; url: string; logo?: string; href?: string };
+  /** Seasonal dressing on the cover: fairy lights, snow and trees for the Christmas edition. */
+  festive?: "christmas";
   /** Sources behind every factual claim. Shown at the end of the edition. */
   sources?: { label: string; url: string }[];
 };
