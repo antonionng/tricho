@@ -107,6 +107,13 @@ export const ADVENT_EDITION_SLUG = "the-christmas-edition";
 export const ADVENT_PATH = `/trichozette/${ADVENT_EDITION_SLUG}`;
 export const ADVENT_ANCHOR = "12-days";
 
+/** The site wears its Christmas dressing, and features the edition and the calendar, until this UK date. */
+export const CHRISTMAS_SEASON_ENDS = "2027-01-06";
+
+export function christmasSeasonLive(today = ukToday()) {
+  return today < CHRISTMAS_SEASON_ENDS;
+}
+
 /** Everything the calendar needs for one reader, worked out on the server. */
 export type AdventLive = {
   doors: PublicDoor[];

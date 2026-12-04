@@ -6,6 +6,7 @@ import { Cover } from "@/components/gazette/Cover";
 import { getEditions } from "@/content/gazette/loader";
 import { FREE_LISTING_DAYS, tierById } from "@/config/subscriptions";
 import { Card, MemberPage, SectionLabel } from "./MemberPage";
+import { ChristmasFeature } from "@/components/advent/ChristmasFeature";
 import { firstName } from "@/lib/community";
 import { hasFullProfile, trialDaysLeft } from "@/lib/directory";
 
@@ -40,6 +41,8 @@ export async function FreeHome({ userId, email }: { userId: string; email: strin
           review, CPD and the referral network whenever you are ready.
         </p>
       </header>
+
+      <ChristmasFeature source="portal" />
 
       {/* Listing status */}
       <Card className="mt-8 flex flex-col gap-4 p-5 sm:flex-row sm:p-6 sm:items-center sm:justify-between">

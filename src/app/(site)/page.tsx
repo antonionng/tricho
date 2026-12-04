@@ -43,6 +43,7 @@ import { getPublicStats, STAT_THRESHOLDS } from "@/lib/stats";
 import { faqLd, JsonLd, pageMetadata } from "@/lib/seo";
 import { site } from "@/config/site";
 import { freeListingOfferLive } from "@/lib/launch";
+import { ChristmasFeature } from "@/components/advent/ChristmasFeature";
 
 export const revalidate = 600;
 
@@ -74,6 +75,9 @@ export default async function HomePage() {
 
   return (
     <>
+      {/* Christmas: the edition and the 12 Days, first thing on the page while the season lasts. */}
+      <ChristmasFeature source="home" />
+
       {/* 1. Hero — the poster, made into a page */}
       <section className="relative overflow-hidden bg-paper">
         <div className="absolute inset-y-0 right-0 hidden w-[52%] lg:block">
