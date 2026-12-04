@@ -126,6 +126,23 @@ export function AdventCalendar({
 
   return (
     <>
+      {!signedIn && (
+        <div className="mb-8 flex flex-col gap-4 border border-paper/25 p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
+          <p className="max-w-xl text-[15px] leading-relaxed text-paper/85">
+            {today === 0
+              ? "Create your free Trichollective account now, so you are ready to claim the first gift when door one opens on Saturday 12 December."
+              : "Create your free Trichollective account to claim today's gift, and we will email you each new door on the morning it opens."}
+          </p>
+          <div className="flex shrink-0 items-center gap-4">
+            <Link href={`/signup?next=${encodeURIComponent(basePath)}`} className="inline-flex h-11 items-center rounded-full bg-paper px-5 text-[15px] font-medium text-ink">
+              Create a free account
+            </Link>
+            <Link href={`/login?next=${encodeURIComponent(basePath)}`} className="text-sm text-paper/80 underline underline-offset-4">
+              Sign in
+            </Link>
+          </div>
+        </div>
+      )}
       <div className="mag-caps mb-6 flex items-center justify-between gap-4 text-[9px] text-paper/60">
         <p aria-live="polite">
           {today === 0

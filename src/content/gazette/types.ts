@@ -106,6 +106,8 @@ export type BuiltInOnlyKind = "gallery" | "people" | "partners" | "partner" | "a
 
 export type Edition = {
   number: number;
+  /** Readable in full by everyone, signed in or not, e.g. the Christmas edition. */
+  openToAll?: boolean;
   slug: string;
   title: string;
   /** Second line of the cover title, in the grey fade. */
