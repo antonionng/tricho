@@ -69,7 +69,7 @@ Match the calendar in the Christmas edition, which is in Trichollective's own bl
 | 5 | Wed 16 Dec | Passion4hair | A free 6 oz Malibu C Scalp Scrub with the 16 oz (£26 + VAT), and two free EMME Nordic Blue brushes with the Malibu C Head Lab Intro Kit (£99 + VAT). Runs to 20 Jan 2027. | Confirmed (codes to come from Passion4hair) |
 | 6 | Thu 17 Dec | Mediceuticals (supplied by Scalp Solutions), @mediceuticalsuk | Extra 15% off Mediceuticals trade prices | Confirmed. Moved from door 8 on 3 Dec so clients can order before Scalp Solutions closes for Christmas. Brand it as Mediceuticals, not Scalp Solutions. Alex Simpson (Alexs@scalpsolutions.uk.com) handles their digital and tags. |
 | 7 | Fri 18 Dec | Kiera SI | Two months free when you sign up for a year, with setup included | Confirmed |
-| 8 | Sat 19 Dec | Trichollective | A front-desk Christmas gift idea from Karley's column | Confirmed |
+| 8 | Sat 19 Dec | Trichollective | Karley's top tips, a printable sheet for clients (`/downloads/karleys-top-tips.pdf`) | Confirmed |
 | 9 | Sun 20 Dec | **TBC brand**, otherwise client guides | Free guides to share with clients | Held for a brand |
 | 10 | Mon 21 Dec | Trichollective | Invite a colleague | Confirmed |
 | 11 | Tue 22 Dec | Trichollective | Trichollective UK, 26 April 2027, Whittlebury Hall | Confirmed |
@@ -110,7 +110,7 @@ Every day: one feed post or reel at **7:30am UK** (the member email goes at 7:30
 | Wed 16 | 5 | "Buy a Malibu C scalp favourite from Passion4hair and receive a free gift with it." |
 | Thu 17 | 6 | "Take an extra 15% off Mediceuticals trade prices before Christmas." |
 | Fri 18 | 7 | "Let Kiera SI answer the phone while you are with a client, with two months free when you sign up for a year." |
-| Sat 19 | 8 | "Put one gift on your front desk that the buyer can explain in a sentence." |
+| Sat 19 | 8 | "Give your clients Karley's five top tips for healthy hair and scalp, ready to print." |
 | Sun 20 | 9 | TBC brand, otherwise "Give clients a free guide they can read at home over Christmas." |
 | Mon 21 | 10 | "Invite a colleague who would love being part of Trichollective." |
 | Tue 22 | 11 | "Save your place at Trichollective UK on 26 April 2027." |
@@ -145,4 +145,4 @@ Day 3 (Little Lady Locks): this is a charity we support, so never label it spons
 - [ ] Secret Hair Solutions has confirmed "NORDISK Volume Tops" is the right product name (it is not on their website yet) and sent their Instagram handle.
 - [x] Ashley sent photographs, the logo and the Dear Santa appeal link on 3 Dec (in `public/partners/little-lady-locks`; the appeal banner is `dear-santa-appeal.jpg`). Door 3 links to https://www.justgiving.com/campaign/help-little-lady-locks.
 - [ ] The three TBC doors are either filled by a confirmed brand or left as the Trichollective content.
-- [ ] Karley has approved the countdown posts.
+- [x] Antonio approved the countdown posts on 4 Dec.

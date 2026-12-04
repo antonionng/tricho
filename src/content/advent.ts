@@ -211,10 +211,11 @@ export const ADVENT_DOORS: AdventDoor[] = [
   {
     day: 8,
     kind: "trichollective",
-    headline: "Front desk",
-    title: "Put one gift on the front desk that the buyer can explain in a sentence.",
-    body: "A Head Spa or scalp consultation voucher works well when the length, what is included and how to book are written on it. For someone experiencing hair loss, a general voucher lets them choose what to book, in their own time.",
-    cta: { label: "Read Karley's Christmas column", href: "/trichozette" },
+    headline: "Top tips",
+    title: "Give your clients Karley's five top tips for healthy hair and scalp, ready to print.",
+    body: "These are the tips Karley shares in her trichology follow-ups, from caring for the scalp and the gut microbiome to sleep, stress and tracking progress month to month. Print the sheet for your front desk or send it after an appointment, and ask each client to write down their one change for the week.",
+    // Karley's own sheet, sent 4 December 2026, set in the Trichollective style.
+    cta: { label: "Download Karley's top tips", href: "/downloads/karleys-top-tips.pdf" },
   },
   {
     day: 9,
