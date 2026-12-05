@@ -112,6 +112,14 @@ const LITTLE_LADY_LOCKS: AdventBrand = {
   partnerSlug: "little-lady-locks",
 };
 
+const EASYDRY: AdventBrand = {
+  name: "Easydry",
+  logoUrl: "/partners/easydry/logo.svg",
+  accent: "#685BC7",
+  website: "https://www.easydry.com",
+  instagram: "loveeasydry",
+};
+
 export const ADVENT_DOORS: AdventDoor[] = [
   {
     day: 1,
@@ -228,11 +236,14 @@ export const ADVENT_DOORS: AdventDoor[] = [
   },
   {
     day: 10,
-    kind: "trichollective",
-    headline: "Bring a friend",
-    title: "Invite a colleague who would love being part of Trichollective.",
-    body: "The people who get the most from Trichollective are the ones who bring their colleagues with them. Share your link with someone you trust and you will both be rewarded when they join.",
-    cta: { label: "Invite a colleague", href: "/members/refer" },
+    kind: "brand",
+    headline: "Less laundry",
+    title: "Spend less time on towel laundry with Easydry's single-use towels.",
+    body: "Easydry makes biodegradable single-use towels, capes and gowns for salons and clinics. Every client gets a fresh towel of their own, and Easydry says a four-stylist salon spends around three hours a day on laundry that these towels take away. Emma and the Easydry team met many of you at Trichollective Ireland.",
+    brand: EASYDRY,
+    // Karley agreed Easydry's door in December 2026. Their Christmas offer is still to come from Emma Reilly (emma@easydry.com):
+    // add it as code, redeem and terms here once she sends it in writing.
+    cta: { label: "Explore Easydry", href: "https://www.easydry.com" },
   },
   {
     day: 11,
