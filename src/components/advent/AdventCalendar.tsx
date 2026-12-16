@@ -358,7 +358,7 @@ function GiftDialog({
                     {c.how && <p className="mag-serif text-[14px] leading-[1.5] text-black/75">{c.how}</p>}
                     {c.url && (
                       <a href={c.url} target="_blank" rel="noopener nofollow sponsored" className="inline-flex w-fit items-center gap-1.5 text-[14px] font-medium underline underline-offset-4">
-                        Open your private claim link <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
+                        {c.urlLabel ?? "Open your private claim link"} <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
                       </a>
                     )}
                   </div>

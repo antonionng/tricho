@@ -34,6 +34,8 @@ export type AdventOffer = {
   how?: string;
   /** A private link from the brand that applies the offer. Shown with the code, after a claim. */
   claimUrl?: string;
+  /** The words on that link, when it is a shop rather than a private claim link. */
+  claimLabel?: string;
 };
 
 export type AdventDoor = {
@@ -115,6 +117,7 @@ const LITTLE_LADY_LOCKS: AdventBrand = {
 const EASYDRY: AdventBrand = {
   name: "Easydry",
   logoUrl: "/partners/easydry/logo.svg",
+  logoOn: "dark",
   accent: "#685BC7",
   website: "https://www.easydry.com",
   instagram: "loveeasydry",
@@ -237,13 +240,31 @@ export const ADVENT_DOORS: AdventDoor[] = [
   {
     day: 10,
     kind: "brand",
-    headline: "Less laundry",
-    title: "Spend less time on towel laundry with Easydry's single-use towels.",
-    body: "Easydry makes biodegradable single-use towels, capes and gowns for salons and clinics. Every client gets a fresh towel of their own, and Easydry says a four-stylist salon spends around three hours a day on laundry that these towels take away. Emma and the Easydry team met many of you at Trichollective Ireland.",
+    headline: "15% off",
+    title: "Save 15% on Easydry's professional, single-use towels for hair and scalp care.",
+    body: "Easydry towels are soft, gentle and, Easydry says, three times more absorbent than cotton, so every client can have a fresh towel with no laundry detergent residue. They come in a range of sizes for scalp treatments, hair loss services and hair system maintenance. Easydry is a Certified B Corporation, and its towels are FSC-certified and certified compostable.",
     brand: EASYDRY,
-    // Karley agreed Easydry's door in December 2026. Their Christmas offer is still to come from Emma Reilly (emma@easydry.com):
-    // add it as code, redeem and terms here once she sends it in writing.
-    cta: { label: "Explore Easydry", href: "https://www.easydry.com" },
+    // Offer, codes, links and terms as sent by Emma Reilly at Easydry on 15 December 2026.
+    offers: [
+      {
+        title: "15% off in the UK",
+        detail: "Save 15% on your first order from the Easydry UK shop.",
+        code: "TRICHO26UK",
+        how: "Enter the code at checkout in the Easydry UK shop.",
+        claimUrl: "https://www.easydry.com/gb/?utm_source=trichollective&utm_medium=referral&utm_campaign=advent_calendar_2026",
+        claimLabel: "Shop Easydry UK",
+      },
+      {
+        title: "15% off in Ireland",
+        detail: "Save 15% on your first order from the Easydry Ireland shop.",
+        code: "TRICHO26",
+        how: "Enter the code at checkout in the Easydry Ireland shop.",
+        claimUrl: "https://www.easydry.com/ie/?utm_source=trichollective&utm_medium=referral&utm_campaign=advent_calendar_2026",
+        claimLabel: "Shop Easydry Ireland",
+      },
+    ],
+    terms: "First orders only, on full-priced products. Valid up to and including 20 January 2027. Cannot be combined with other discounts.",
+    cta: { label: "Explore Easydry", href: "https://www.easydry.com/?utm_source=trichollective&utm_medium=referral&utm_campaign=advent_calendar_2026" },
   },
   {
     day: 11,
