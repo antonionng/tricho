@@ -34,6 +34,8 @@ export type AdventOffer = {
   how?: string;
   /** A private link from the brand that applies the offer. Shown with the code, after a claim. */
   claimUrl?: string;
+  /** The words on that link, when it is a shop rather than a private claim link. */
+  claimLabel?: string;
 };
 
 export type AdventDoor = {
@@ -110,6 +112,15 @@ const LITTLE_LADY_LOCKS: AdventBrand = {
   instagram: "littleladylocks",
   logoUrl: "/partners/little-lady-locks/logo-roundel.jpg",
   partnerSlug: "little-lady-locks",
+};
+
+const EASYDRY: AdventBrand = {
+  name: "Easydry",
+  logoUrl: "/partners/easydry/logo.svg",
+  logoOn: "dark",
+  accent: "#685BC7",
+  website: "https://www.easydry.com",
+  instagram: "loveeasydry",
 };
 
 export const ADVENT_DOORS: AdventDoor[] = [
@@ -228,11 +239,32 @@ export const ADVENT_DOORS: AdventDoor[] = [
   },
   {
     day: 10,
-    kind: "trichollective",
-    headline: "Bring a friend",
-    title: "Invite a colleague who would love being part of Trichollective.",
-    body: "The people who get the most from Trichollective are the ones who bring their colleagues with them. Share your link with someone you trust and you will both be rewarded when they join.",
-    cta: { label: "Invite a colleague", href: "/members/refer" },
+    kind: "brand",
+    headline: "15% off",
+    title: "Save 15% on Easydry's professional, single-use towels for hair and scalp care.",
+    body: "Easydry towels are soft, gentle and, Easydry says, three times more absorbent than cotton, so every client can have a fresh towel with no laundry detergent residue. They come in a range of sizes for scalp treatments, hair loss services and hair system maintenance. Easydry is a Certified B Corporation, and its towels are FSC-certified and certified compostable.",
+    brand: EASYDRY,
+    // Offer, codes, links and terms as sent by Emma Reilly at Easydry on 15 December 2026.
+    offers: [
+      {
+        title: "15% off in the UK",
+        detail: "Save 15% on your first order from the Easydry UK shop.",
+        code: "TRICHO26UK",
+        how: "Enter the code at checkout in the Easydry UK shop.",
+        claimUrl: "https://www.easydry.com/gb/?utm_source=trichollective&utm_medium=referral&utm_campaign=advent_calendar_2026",
+        claimLabel: "Shop Easydry UK",
+      },
+      {
+        title: "15% off in Ireland",
+        detail: "Save 15% on your first order from the Easydry Ireland shop.",
+        code: "TRICHO26",
+        how: "Enter the code at checkout in the Easydry Ireland shop.",
+        claimUrl: "https://www.easydry.com/ie/?utm_source=trichollective&utm_medium=referral&utm_campaign=advent_calendar_2026",
+        claimLabel: "Shop Easydry Ireland",
+      },
+    ],
+    terms: "First orders only, on full-priced products. Valid up to and including 20 January 2027. Cannot be combined with other discounts.",
+    cta: { label: "Explore Easydry", href: "https://www.easydry.com/?utm_source=trichollective&utm_medium=referral&utm_campaign=advent_calendar_2026" },
   },
   {
     day: 11,

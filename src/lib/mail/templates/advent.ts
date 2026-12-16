@@ -30,7 +30,7 @@ export function adventClaimEmail(p: { name: string | null; door: AdventDoor }): 
       facts: [
         ...(d.offers ?? []).map((o): [string, string] => [
           o.code ? `Code ${o.code}` : "Offer",
-          [o.detail, o.how, o.claimUrl ? `Your private claim link: ${o.claimUrl}` : null].filter(Boolean).join(" "),
+          [o.detail, o.how, o.claimUrl ? `${o.claimLabel ?? "Your private claim link"}: ${o.claimUrl}` : null].filter(Boolean).join(" "),
         ]),
         ...(d.redeem ? ([["How to use it", d.redeem]] as [string, string][]) : []),
         ...(d.terms ? ([["Terms", d.terms]] as [string, string][]) : []),
